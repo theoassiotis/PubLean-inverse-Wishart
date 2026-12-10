@@ -8,7 +8,7 @@ Run the lightweight checks with Python 3.11 or newer.
 python3 verification/check.py
 ```
 
-This checks the file inventory, SHA-256 digests, Lean executable tokens, exact challenge signatures, permitted challenge placeholders, local imports, pinned dependencies, documentation links and evidence excerpts. It performs no Lean compilation.
+This checks the file inventory, SHA-256 digests, Lean executable tokens, exact challenge signatures, permitted challenge placeholders, local imports, pinned dependencies, documentation links and evidence excerpts. It performs no Lean compilation. Working dependency caches and Git metadata are excluded from the payload scan; symlinks in the payload are rejected.
 
 Run full verification on Linux with the pinned Lean distributions and Bubblewrap installed.
 

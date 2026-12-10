@@ -1,0 +1,38 @@
+Source commit: d2ee63e3e04438f424ae90474512afb9c0e7f612
+Platform: Linux x86_64
+Fresh package and companion compilation; pinned public dependency caches reused.
+
+Directory: .
+Command: lake build
+Exit status: 0; elapsed seconds: 116.575
+Build completed successfully (3233 jobs).
+
+Directory: .
+Command: lake env lean comparators/analysis/Solution.lean
+Exit status: 0; elapsed seconds: 12.339
+
+Directory: verification/native
+Command: lake build
+Exit status: 0; elapsed seconds: 936.605
+Build completed successfully (9419 jobs).
+
+Directory: verification/native
+Command: lake env lean ../Check.lean
+Exit status: 0; elapsed seconds: 4.499
+'InverseWishart.NativeReuseCheck.theorem1_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseWishart.NativeReuseCheck.ovClassification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseWishart.NativeReuseCheck.spectralMixingRecovery_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Directory: verification/native
+Command: lake build Finite
+Exit status: 0; elapsed seconds: 14.586
+Build completed successfully (8343 jobs).
+
+Directory: verification/native
+Command: lake env lean ../../comparators/matrix/Solution.lean
+Exit status: 0; elapsed seconds: 4.164
+
+These are ordinary compilation and exact-type/axiom checks, not new Comparator or independent kernel runs.
+Cache download attempts: stopped with launcher status 143 following HTTP 403 from cache.mathlib.org.
+Source-inventory check: first post-cache invocation failed on an ignored dependency-cache symlink; corrected payload traversal passed.
+Payload-scanner regression cases: 4 passed.

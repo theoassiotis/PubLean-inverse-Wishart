@@ -3,6 +3,7 @@ from pathlib import Path
 import argparse
 import hashlib
 import json
+import os
 import re
 import tomllib
 from lean_lex import spans, token_hash, tokens, self_test
@@ -16,8 +17,16 @@ def load(path):
     return json.loads((ROOT / path).read_text())
 
 def files():
-    return [p for p in ROOT.rglob('*') if p.is_file() and
-            not any(x in {'.lake', '.git', '__pycache__'} for x in p.relative_to(ROOT).parts)]
+    result = []
+    ignored = {'.lake', '.git', '__pycache__'}
+    for parent, directories, names in os.walk(ROOT, followlinks=False):
+        directories[:] = [d for d in directories if d not in ignored]
+        names = [n for n in names if n not in ignored]
+        for name in directories + names:
+            p = Path(parent) / name
+            assert not p.is_symlink(), p
+        result.extend(Path(parent) / name for name in names if (Path(parent) / name).is_file())
+    return result
 
 def check():
     self_test()
@@ -31,7 +40,6 @@ def check():
     actual = {str(p.relative_to(ROOT)) for p in files()}
     assert actual == set(expected) | {'verification/files.sha256'}, actual ^ set(expected)
     assert not (ROOT / '.github').exists()
-    assert not any(p.is_symlink() for p in ROOT.rglob('*'))
     lean = load('verification/lean-sources.json')
     assert set(lean) == {str(p.relative_to(ROOT)) for p in files() if p.suffix == '.lean'}
     holes = []

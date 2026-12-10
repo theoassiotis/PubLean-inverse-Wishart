@@ -1,0 +1,318 @@
+{
+  "schema": 1,
+  "source_commit": "d2ee63e3e04438f424ae90474512afb9c0e7f612",
+  "date": "2026-12-10",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu_quota_cores": 4,
+  "memory_limit_bytes": 17179869184,
+  "toolchains": {
+    "v4.35.0": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "v4.36.0-rc2": "Lean (version 4.36.0-rc2, x86_64-unknown-linux-gnu, commit b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a, Release)"
+  },
+  "commands": [
+    {
+      "graph": "root",
+      "command": [
+        "lake",
+        "build"
+      ],
+      "working_directory_relative": ".",
+      "started_utc": "2026-12-10T12:45:24.203547+00:00",
+      "source_commit": "d2ee63e3e04438f424ae90474512afb9c0e7f612",
+      "lean_num_threads": 2,
+      "exit_status": 0,
+      "elapsed_seconds": 116.575,
+      "completed_utc": "2026-12-10T12:47:20.778457+00:00"
+    },
+    {
+      "graph": "root",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "comparators/analysis/Solution.lean"
+      ],
+      "working_directory_relative": ".",
+      "started_utc": "2026-12-10T12:47:20.781679+00:00",
+      "source_commit": "d2ee63e3e04438f424ae90474512afb9c0e7f612",
+      "lean_num_threads": 2,
+      "exit_status": 0,
+      "elapsed_seconds": 12.339,
+      "completed_utc": "2026-12-10T12:47:33.120953+00:00"
+    },
+    {
+      "graph": "native",
+      "command": [
+        "lake",
+        "build"
+      ],
+      "working_directory_relative": "verification/native",
+      "started_utc": "2026-12-10T12:45:50.596030+00:00",
+      "source_commit": "d2ee63e3e04438f424ae90474512afb9c0e7f612",
+      "lean_num_threads": 2,
+      "exit_status": 0,
+      "elapsed_seconds": 936.605,
+      "completed_utc": "2026-12-10T13:01:27.201434+00:00"
+    },
+    {
+      "graph": "native",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "../Check.lean"
+      ],
+      "working_directory_relative": "verification/native",
+      "started_utc": "2026-12-10T13:01:27.203963+00:00",
+      "source_commit": "d2ee63e3e04438f424ae90474512afb9c0e7f612",
+      "lean_num_threads": 2,
+      "exit_status": 0,
+      "elapsed_seconds": 4.499,
+      "completed_utc": "2026-12-10T13:01:31.702874+00:00"
+    },
+    {
+      "graph": "matrix",
+      "command": [
+        "lake",
+        "build",
+        "Finite"
+      ],
+      "working_directory_relative": "verification/native",
+      "started_utc": "2026-12-10T13:01:42.759020+00:00",
+      "source_commit": "d2ee63e3e04438f424ae90474512afb9c0e7f612",
+      "lean_num_threads": 2,
+      "exit_status": 0,
+      "elapsed_seconds": 14.586,
+      "completed_utc": "2026-12-10T13:01:57.344792+00:00"
+    },
+    {
+      "graph": "matrix",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "../../comparators/matrix/Solution.lean"
+      ],
+      "working_directory_relative": "verification/native",
+      "started_utc": "2026-12-10T13:01:57.345198+00:00",
+      "source_commit": "d2ee63e3e04438f424ae90474512afb9c0e7f612",
+      "lean_num_threads": 2,
+      "exit_status": 0,
+      "elapsed_seconds": 4.164,
+      "completed_utc": "2026-12-10T13:02:01.509598+00:00"
+    }
+  ],
+  "principal_axioms": {
+    "InverseWishart.NativeReuseCheck.theorem1_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "InverseWishart.NativeReuseCheck.ovClassification": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "InverseWishart.NativeReuseCheck.spectralMixingRecovery_weak": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "dependency_manifests": {
+    "lake-manifest.json": {
+      "sha256": "eee38f2c291145d3dc1092c0a60ca2733e2c7c8da044de67ab021adff0b7dc3a",
+      "public_dependencies": [
+        {
+          "name": "mathlib",
+          "url": "https://github.com/leanprover-community/mathlib4.git",
+          "rev": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+        },
+        {
+          "name": "plausible",
+          "url": "https://github.com/leanprover-community/plausible",
+          "rev": "dfa4f38190d07c37e315953e08b90fe2d95b3c24"
+        },
+        {
+          "name": "LeanSearchClient",
+          "url": "https://github.com/leanprover-community/LeanSearchClient",
+          "rev": "d6b4c7be5be75ec4917c873ac50c756dc1436372"
+        },
+        {
+          "name": "importGraph",
+          "url": "https://github.com/leanprover-community/import-graph",
+          "rev": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93"
+        },
+        {
+          "name": "proofwidgets",
+          "url": "https://github.com/leanprover-community/ProofWidgets4",
+          "rev": "df72b022e558978a1c50264cfc4d7fec86fa8e04"
+        },
+        {
+          "name": "aesop",
+          "url": "https://github.com/leanprover-community/aesop",
+          "rev": "4a174c490d8707121c4a9290800489f105d85e07"
+        },
+        {
+          "name": "Qq",
+          "url": "https://github.com/leanprover-community/quote4",
+          "rev": "dce0ad79c486cb1fb504af04f953c3466b0c6db8"
+        },
+        {
+          "name": "batteries",
+          "url": "https://github.com/leanprover-community/batteries",
+          "rev": "66e469188fe07963e5cf666c7d4433f45b8131c5"
+        },
+        {
+          "name": "Cli",
+          "url": "https://github.com/leanprover/lean4-cli",
+          "rev": "c24fe6078c630e89b489bffe59b3e20ac30d12c8"
+        }
+      ]
+    },
+    "verification/native/lake-manifest.json": {
+      "sha256": "eb1be2129ed382014dead4e638a6c97076b680997810434e0a0a72c9fb498736",
+      "public_dependencies": [
+        {
+          "name": "mathlib",
+          "url": "https://github.com/leanprover-community/mathlib4.git",
+          "rev": "7bcc5e95ffc0d80d94adc6f17715f224d59d209b"
+        },
+        {
+          "name": "plausible",
+          "url": "https://github.com/leanprover-community/plausible",
+          "rev": "129d1ba9a16bc0660f46c79e9fb041ef5d5d80de"
+        },
+        {
+          "name": "LeanSearchClient",
+          "url": "https://github.com/leanprover-community/LeanSearchClient",
+          "rev": "c61286b7b63cbfd563b28e11e81d0a18233a044a"
+        },
+        {
+          "name": "importGraph",
+          "url": "https://github.com/leanprover-community/import-graph",
+          "rev": "e5d5639bedc7feecfbcb98e30b3bf26463d9f722"
+        },
+        {
+          "name": "proofwidgets",
+          "url": "https://github.com/leanprover-community/ProofWidgets4",
+          "rev": "16259c0d07d61ee37d999d05b5cf96338b8daa11"
+        },
+        {
+          "name": "aesop",
+          "url": "https://github.com/leanprover-community/aesop",
+          "rev": "7d11bfa88558f8d3d90afdf6bd877ed70001498d"
+        },
+        {
+          "name": "Qq",
+          "url": "https://github.com/leanprover-community/quote4",
+          "rev": "b0256621cb88178e9ad932a53633077b3029e621"
+        },
+        {
+          "name": "batteries",
+          "url": "https://github.com/leanprover-community/batteries",
+          "rev": "4af7237d146261353907b06a01b6f3fc06cfa067"
+        },
+        {
+          "name": "Cli",
+          "url": "https://github.com/leanprover/lean4-cli",
+          "rev": "c09cb1e4f1e6e1c231a1175a12b681b075054a1b"
+        }
+      ]
+    },
+    "vendor/RandomEntire/lake-manifest.json": {
+      "sha256": "dfffd09d23c7ff247f5ef54f3a15096a21d21f4a887880ecb718956d7aeaa5a8",
+      "public_dependencies": [
+        {
+          "name": "mathlib",
+          "url": "https://github.com/leanprover-community/mathlib4.git",
+          "rev": "7bcc5e95ffc0d80d94adc6f17715f224d59d209b"
+        },
+        {
+          "name": "plausible",
+          "url": "https://github.com/leanprover-community/plausible",
+          "rev": "129d1ba9a16bc0660f46c79e9fb041ef5d5d80de"
+        },
+        {
+          "name": "LeanSearchClient",
+          "url": "https://github.com/leanprover-community/LeanSearchClient",
+          "rev": "c61286b7b63cbfd563b28e11e81d0a18233a044a"
+        },
+        {
+          "name": "importGraph",
+          "url": "https://github.com/leanprover-community/import-graph",
+          "rev": "e5d5639bedc7feecfbcb98e30b3bf26463d9f722"
+        },
+        {
+          "name": "proofwidgets",
+          "url": "https://github.com/leanprover-community/ProofWidgets4",
+          "rev": "16259c0d07d61ee37d999d05b5cf96338b8daa11"
+        },
+        {
+          "name": "aesop",
+          "url": "https://github.com/leanprover-community/aesop",
+          "rev": "7d11bfa88558f8d3d90afdf6bd877ed70001498d"
+        },
+        {
+          "name": "Qq",
+          "url": "https://github.com/leanprover-community/quote4",
+          "rev": "b0256621cb88178e9ad932a53633077b3029e621"
+        },
+        {
+          "name": "batteries",
+          "url": "https://github.com/leanprover-community/batteries",
+          "rev": "4af7237d146261353907b06a01b6f3fc06cfa067"
+        },
+        {
+          "name": "Cli",
+          "url": "https://github.com/leanprover/lean4-cli",
+          "rev": "c09cb1e4f1e6e1c231a1175a12b681b075054a1b"
+        }
+      ]
+    }
+  },
+  "lean_source_ledger_sha256": "f946465f824c9c20f6b6dabb4c18254c31e47906fab73797eb7cb2447438950f",
+  "statement_contracts_sha256": "68015a19711279cc5e8ce36af45117f6acbf802718e7593bcbb53b3c1ba9b340",
+  "historical_lean_token_bindings_checked": 625,
+  "mathematical_source_and_build_inputs_unchanged": true,
+  "public_dependency_cache_policy": "Exact pinned public dependency build caches, with clean tracked source; no project or companion build artifacts copied.",
+  "cache_download_attempts": {
+    "root": {
+      "launcher_exit_status": 143,
+      "outcome": "Stopped after repeated HTTP 403"
+    },
+    "native": {
+      "launcher_exit_status": 143,
+      "outcome": "Stopped after repeated HTTP 403"
+    }
+  },
+  "payload_scanner_regression": {
+    "checked_script_sha256": "81069cf004b9785b7ce63e9740fdf8d111847abfcf9dd2de5c6760146f87a648",
+    "passed_cases": [
+      "ignored dependency cache symlink excluded",
+      "worktree metadata file excluded",
+      "payload file symlink rejected",
+      "payload directory symlink rejected"
+    ],
+    "exit_status": 0
+  },
+  "initial_post_cache_inventory_exit_status": 1,
+  "corrected_post_cache_inventory_exit_status": 0,
+  "new_comparator_runs": false,
+  "new_independent_kernel_runs": false,
+  "new_paper_statement_audit": false,
+  "excerpt_sha256": "584bbc8ea50ba6f5319cb691b8570da8643cb682a67993f4d52a27c86f752909",
+  "raw_log_sha256": {
+    "root-cache.log": "1062341a0ecf4d8284e01faddd2a6c2eaf5d6124b6e71e24c23f70dc8d95dd33",
+    "native-cache.log": "d697b5cef9ce5ebe1093495965f07bbe6dee8c290e05086a9be38ca2911629dc",
+    "root-build.log": "07783500fdccb64778b1be02ae1b7a6e29161281e15876d74d14920c42125343",
+    "root-solution.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "native-build.log": "5a42e100c36bed4fd5cb15fc106989088ed2536de0aa8a3976ec73d6a08d2e44",
+    "native-check.log": "f477dd9bbf49d9c8b6a0dc3b536077267064ac9adf6e1b383cfc14f5548d2603",
+    "matrix-finite.log": "45cfdd66adb32216b0abeb31a0b17a3bc9bdda55dc90a886d7baa974c98a0dae",
+    "matrix-solution.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lightweight-after-build.log": "0172e7c796f04c7e3eefb48eba12297bf262db303cf2e1799bb8acfd6b9100f2",
+    "lightweight-fixed-v2.log": "271950abd7b669c6d832d78cd07dd5a0c37af71dd5ddf40a92a7b200f9f48e6a"
+  },
+  "excerpt_policy": "Selected command results, build completion lines and the complete exact-type consumer output. Full logs are retained separately; host paths and compilation progress are omitted."
+}
