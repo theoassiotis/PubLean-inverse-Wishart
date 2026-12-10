@@ -1,0 +1,27 @@
+[
+  {
+    "public": "verification/evidence/analysis-verdict.txt",
+    "raw_sha256": "7e77069ccd2cb7cebca853702a17422157a40eaf9234b2e971f3e68715421903",
+    "excerpt_sha256": "50ecb3d1e3eb8b492e654294e847768a15b8e368d51d45db2e5f4ebc1c08c40d"
+  },
+  {
+    "public": "verification/evidence/matrix-verdict.txt",
+    "raw_sha256": "2c8a1285153d2ac838ff12abeacdc41d7b18f822402289094c4e69a428118001",
+    "excerpt_sha256": "2c8a1285153d2ac838ff12abeacdc41d7b18f822402289094c4e69a428118001"
+  },
+  {
+    "public": "verification/evidence/matrix-kernels.txt",
+    "raw_sha256": "453243f5b9f3ffb9a098867c30aab5c629ff02ea1892d3bce0349503f7a9e192",
+    "excerpt_sha256": "453243f5b9f3ffb9a098867c30aab5c629ff02ea1892d3bce0349503f7a9e192"
+  },
+  {
+    "public": "verification/evidence/production-build.txt",
+    "raw_sha256": "527ffbd8a68c2dd480f0eee8e7f06dfd38071e170d0df52262903662d3ef3671",
+    "excerpt_sha256": "8a57c36c852a95a33b94d0ecbee787310c01c22854448da2684f8cb20fe91361"
+  },
+  {
+    "public": "verification/evidence/sandbox-failure.txt",
+    "raw_sha256": "2af6243da40696a80351e64d44854d2a3f22795a51b94be7f6624a8cd4c704cb",
+    "excerpt_sha256": "2af6243da40696a80351e64d44854d2a3f22795a51b94be7f6624a8cd4c704cb"
+  }
+]

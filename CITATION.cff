@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the mathematical paper when using this formalisation."
+type: software
+license: Apache-2.0
+title: "Ergodic decomposition for inverse Wishart measures: Lean formalisation"
+authors:
+  - family-names: Assiotis
+    given-names: Theodoros
+preferred-citation:
+  type: article
+  title: "Ergodic Decomposition for Inverse Wishart Measures on Infinite Positive-Definite Matrices"
+  authors:
+    - family-names: Assiotis
+      given-names: Theodoros
+  year: 2019
+  doi: "10.3842/SIGMA.2019.067"
+  url: "https://arxiv.org/abs/1901.03117v3"

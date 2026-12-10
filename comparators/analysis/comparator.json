@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "InverseWishartComparator.finiteCorrelation",
+    "InverseWishartComparator.besselIntegral",
+    "InverseWishartComparator.laguerreHardEdge",
+    "InverseWishartComparator.inverseLaguerreHardEdge",
+    "InverseWishartComparator.besselDiagonalMass",
+    "InverseWishartComparator.smallParticles",
+    "InverseWishartComparator.wavefunctionBounds",
+    "InverseWishartComparator.laguerreTail",
+    "InverseWishartComparator.truncatedTrace",
+    "InverseWishartComparator.correlationDensityLimit"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

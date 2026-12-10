@@ -1,0 +1,2506 @@
+{
+  "schema": 1,
+  "relationship": "Executable-token identity with historical checked inputs; configurations adapted to bundled relative paths. Historical outputs are excerpts.",
+  "sources": [
+    {
+      "path": "InverseWishart.lean",
+      "executable_token_sha256": "fec82d5c5cad17cb4f9e5fd67b807199a6b408a850f8f98eb394db17569769bc"
+    },
+    {
+      "path": "InverseWishart/FiniteKernelTransport.lean",
+      "executable_token_sha256": "7313b58a27fb2e9bfe632f5a0bc5a14b1b96401ceaf70d75c6f24fddf4abef04"
+    },
+    {
+      "path": "InverseWishart/LaguerreCorrelation.lean",
+      "executable_token_sha256": "34c1d58a250ee5fbe30e4bba2cbe60bc27022e233fdd1750f3bf0891b7fd8226"
+    },
+    {
+      "path": "InverseWishart/SmallParticleEstimates.lean",
+      "executable_token_sha256": "7923a238b46985d1a9e61bdd224f6eaacd3862459112077cf93ae09e33096961"
+    },
+    {
+      "path": "InverseWishart/LaguerreProjection.lean",
+      "executable_token_sha256": "2f8a45c96e8f89cbeb968b79caa955f7dd2884e1239af5f7acb10e22f894f29e"
+    },
+    {
+      "path": "InverseWishart/SymmetricChamber.lean",
+      "executable_token_sha256": "dbc7cf3c90685662bf0ddeaa741377212d357627ff339273324ae425cf9fff83"
+    },
+    {
+      "path": "InverseWishart/LaguerreSmallArgument.lean",
+      "executable_token_sha256": "1d06de46054699856a24b69afda847196abfe5851fffccfc029c129aca31298b"
+    },
+    {
+      "path": "InverseWishart/LaguerreMoments.lean",
+      "executable_token_sha256": "9e8af1a343ec7e742e518f472af4babbf5b3009ec5eb45ab0d3252782925569a"
+    },
+    {
+      "path": "InverseWishart/LaguerreMehlerHeine.lean",
+      "executable_token_sha256": "7fb7195cc6e9031a1b8b687550d60b8c95c18ce0a6ae490c0a5c28174d6a2067"
+    },
+    {
+      "path": "InverseWishart/FactorialRecovery.lean",
+      "executable_token_sha256": "5e3cc0ff1e40d563467657ea37dc8b8ba2551ae06f7bb6e94811552429cb6ebe"
+    },
+    {
+      "path": "InverseWishart/GammaRatios.lean",
+      "executable_token_sha256": "81e37438f0e7d07ce1aacda2626b86d1b2725bcafd77e293f3f7bc2cce6c7633"
+    },
+    {
+      "path": "InverseWishart/ReciprocalDensity.lean",
+      "executable_token_sha256": "f9f5502aa35fcef196730e2fc5bd7c57de1ca02984303bd8af4cc92bfa3db383"
+    },
+    {
+      "path": "InverseWishart/CorrelationLimit.lean",
+      "executable_token_sha256": "484cbea6afcbbf799166415be1150bcf2514b7850963d1ee991b01c265777f83"
+    },
+    {
+      "path": "InverseWishart/FactorialMeasure.lean",
+      "executable_token_sha256": "412e8cee42a32b52ddd4741d197d90507aeb3b067d8c8fb54e63d9a116b67c7c"
+    },
+    {
+      "path": "InverseWishart/SpectralRecovery.lean",
+      "executable_token_sha256": "c714986cd9f25808cf5c6bd424605d403d5590cd9208e421837a17132fca6dbb"
+    },
+    {
+      "path": "InverseWishart/Kernels.lean",
+      "executable_token_sha256": "be9ae784ef5eb5cf64946bc0be7aca3eae45a9538461f5998af9dc9514acddbe"
+    },
+    {
+      "path": "InverseWishart/FiniteKernelDraft.lean",
+      "executable_token_sha256": "1836d22bbf3dfb919eafa4d98052819bb37763570db56825ffd37e3cf21c0908"
+    },
+    {
+      "path": "InverseWishart/PositiveProduct.lean",
+      "executable_token_sha256": "77cd9a6626f3d3eae79765ac2787e738b52b07f6a2dac60fddba0115123c8944"
+    },
+    {
+      "path": "InverseWishart/Statements.lean",
+      "executable_token_sha256": "daafc6064ca9a3a4878854b027c859261929868bc9094253cc8c65d48165b4fb"
+    },
+    {
+      "path": "InverseWishart/LaguerreHardEdge.lean",
+      "executable_token_sha256": "1622167676315de423de249dbce926722549597190ab18cc40a68fa471387049"
+    },
+    {
+      "path": "InverseWishart/LaguerreEnergy.lean",
+      "executable_token_sha256": "c431b1a2b1c0789faf62eb6c19cb11b4c47fce4976f3f686a9cfbd1b32c70cdf"
+    },
+    {
+      "path": "InverseWishart/LaguerreJointDensity.lean",
+      "executable_token_sha256": "56322f2480f1aa2a378c8a6905d4100a680fcff371b09ef38b12c3bfad171a48"
+    },
+    {
+      "path": "InverseWishart/MatrixWeyl.lean",
+      "executable_token_sha256": "2aec8b32b4b75ffda342d57cf444c860e17878d89da417354e6f412de17d0949"
+    },
+    {
+      "path": "InverseWishart/ReciprocalChamber.lean",
+      "executable_token_sha256": "6e7bad6c96ac57433e6105b1e33dc1f9d82eca8dcea0dddd5075497d1ef5f1d3"
+    },
+    {
+      "path": "InverseWishart/InfiniteParticles.lean",
+      "executable_token_sha256": "88ada0221239d874b385124a26d35edc24223b6f4213d366311c4ebc3c7eed1e"
+    },
+    {
+      "path": "InverseWishart/SmallParticlePowers.lean",
+      "executable_token_sha256": "a6604f42159291450b01c9d913cab9de324c0623acfdd46278ad0eaec55e0b60"
+    },
+    {
+      "path": "InverseWishart/LaguerreFixedWindow.lean",
+      "executable_token_sha256": "e99e24c2eb87f41e1c1778a1f33951231186401fc781559c67082aef9beec3f0"
+    },
+    {
+      "path": "InverseWishart/LaguerreDifferential.lean",
+      "executable_token_sha256": "e0b95bfed0f60cc77299dc36fc3ca4fb26de54a9fec30961b62a0da9b02a9957"
+    },
+    {
+      "path": "InverseWishart/ProjectionProduct.lean",
+      "executable_token_sha256": "27cbee8d376862da489a33f8dced1cd670dc37b4a626d190a078ac4a66dede50"
+    },
+    {
+      "path": "InverseWishart/ProjectionMarginal.lean",
+      "executable_token_sha256": "310d4baecbb31e110733fc89fba51f0c21b296ed335ab3b01a24c86fc6b4f6cc"
+    },
+    {
+      "path": "InverseWishart/State.lean",
+      "executable_token_sha256": "8b574cfbc1a3ce8f83ff37e2885b836415c48fd46366aaf84a24d6c192d3a1ed"
+    },
+    {
+      "path": "InverseWishart/HardEdgeScaling.lean",
+      "executable_token_sha256": "a548a5d4b8c076c56f9adc82052c8c58149786fca0dfe368d5734bf47ef3f4fe"
+    },
+    {
+      "path": "InverseWishart/ParticleVariance.lean",
+      "executable_token_sha256": "163d9a19565670d07d611ab29686408dc533d975d2445fe522e84653d3ed5376"
+    },
+    {
+      "path": "InverseWishart/SmallParticleExpectation.lean",
+      "executable_token_sha256": "8c2ab683bc6d53c698dbe460210480741ae4a3b5e9ef91c98cc815195c068ddc"
+    },
+    {
+      "path": "InverseWishart/ProjectionIntegration.lean",
+      "executable_token_sha256": "38c9ae21625c1d637ffd9f946c1b5a4fda41252dff72f0ae676911231ed997b3"
+    },
+    {
+      "path": "InverseWishart/BesselDiagonalMass.lean",
+      "executable_token_sha256": "75bcb999d0c5ea7189cfb25e8759a4b3c56c7d15f083e6d0be38727d1d36fb64"
+    },
+    {
+      "path": "InverseWishart/MassDefect.lean",
+      "executable_token_sha256": "3c2eb388397e52f7f63478c5903d32be473ff08473a46b3dbdcd74cde86f58de"
+    },
+    {
+      "path": "InverseWishart/SmallParticles.lean",
+      "executable_token_sha256": "e3fa8d7a92999e881356b99b20f426dc2c9a48b826984a92dfbdfa7bc3a063b3"
+    },
+    {
+      "path": "InverseWishart/BesselPolynomialShift.lean",
+      "executable_token_sha256": "ee764b6e5a7aac61c05baaf64bdbe9a021bab37e52c17b280da3e22fcc2a46d8"
+    },
+    {
+      "path": "InverseWishart/UniformSmallParticles.lean",
+      "executable_token_sha256": "0a628491c330541e3320b971186ac930ceeecb2fbe20f663486db5c3fd59089b"
+    },
+    {
+      "path": "InverseWishart/BesselIntegral.lean",
+      "executable_token_sha256": "a7cdde0c732141003a89526cf787fc6ea02d9ea04451a796ae1071ab04f3dcb9"
+    },
+    {
+      "path": "InverseWishart/MainReduction.lean",
+      "executable_token_sha256": "150e8aaa67c52078172d2706f7cbab3a72e2ee0c9e642fac9e6649c7850c58f9"
+    },
+    {
+      "path": "InverseWishart/LocalParticleMoments.lean",
+      "executable_token_sha256": "69c78d2a9cc99983bd17116b9391ce20542f64bbfd2ea6bac0f3f6dd5f505128"
+    },
+    {
+      "path": "InverseWishart/LocalFactorialLimit.lean",
+      "executable_token_sha256": "e068e5bf0a9c583ecfec5546ffeee39f16f1fe460d68ed88a7b722c1cf59bafc"
+    },
+    {
+      "path": "verification/native/NativeOrbital.lean",
+      "executable_token_sha256": "228c090700ab4ff03a852a77e2238bbea85595ef1983a1c51670928abb13668a"
+    },
+    {
+      "path": "verification/native/NativeBridge.lean",
+      "executable_token_sha256": "70cedcbb0ee527ec806e8cf22a20c3bbe11de25767ebb939611ef9d274ad375c"
+    },
+    {
+      "path": "verification/native/Native.lean",
+      "executable_token_sha256": "88114862452fa6f73e4d5e05c79d2e7dbdd79d26465a1977464210bdcc932c2d"
+    },
+    {
+      "path": "verification/native/NativeClassification.lean",
+      "executable_token_sha256": "7d0e7831aa041497d90fe6ac9395ddcfb05c7e18cf89f919048b762987986abc"
+    },
+    {
+      "path": "verification/native/NativeMixing.lean",
+      "executable_token_sha256": "aa4d2aa4f1220c7548a93d5f24875f4b398aef88d50f94d094c1db967b86aa37"
+    },
+    {
+      "path": "verification/native/NativeTheorem.lean",
+      "executable_token_sha256": "7ec3b5525c22b528ea8f263ef8274f329e628476d1d3d87053f679c1d10c071d"
+    },
+    {
+      "path": "verification/native/Finite.lean",
+      "executable_token_sha256": "e28797e64f836a47eca6014949fa57abbac752e3f7e2cf88f5dcb9e32c277932"
+    },
+    {
+      "path": "verification/native/NativeBoundary.lean",
+      "executable_token_sha256": "288f2912a6403493d8250c96988047b25afa0e86f0a30f696d4cf9d4188a3ad2"
+    },
+    {
+      "path": "comparators/matrix/Solution.lean",
+      "executable_token_sha256": "ea8ed3d52675604cf0af81fb0049ea984cfd8808f33c76b95668ca45275702d9"
+    },
+    {
+      "path": "comparators/matrix/Challenge.lean",
+      "executable_token_sha256": "04a0b2d5890983402bf03678a4f0f0a90d036665747274bdff3cdb4a53857c64"
+    },
+    {
+      "path": "comparators/analysis/Solution.lean",
+      "executable_token_sha256": "83dd5d86b2fdf54ba1db0311b50db41044727f32ef2df6a8b637ace61d3286ff"
+    },
+    {
+      "path": "comparators/analysis/Challenge.lean",
+      "executable_token_sha256": "cbbd9dc4e5651c615b445031c0d85360e47b6726798d60e96fbc980627a053d8"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/AlmostSureBridge.lean",
+      "executable_token_sha256": "5de01a40a6eaca3d5196fb599092f9475d3b9ee7e652d733066c47890bfb4b59"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/AlternatingPolynomialRoots.lean",
+      "executable_token_sha256": "ec45a1fb5afba88dfdda31afb1e9b3c8d3a2a7e146664d7b2d20447607d6c0fc"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/ArrayRealisation.lean",
+      "executable_token_sha256": "291572ca5b8cc20f2b2c924c6768b77e27cf1b0e3ccc376a47d90b7ef6cca0da"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/ArrowMatrixDeterminant.lean",
+      "executable_token_sha256": "9d5844ffc81822ba6fb79ae94c65add32ccf0d9e80504bc9eedd9fdf1224c167"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/AugmentedResidueJacobian.lean",
+      "executable_token_sha256": "4a511cd21e9fc2e034c7111829d4ebd4c7db07e2ee82391646a6acc20c5bdfca"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/BorderedPolynomial.lean",
+      "executable_token_sha256": "6a3a16321d9efe6627f8b876de14d7eeb1b91ecd56c81fe94f01b3e77506a746"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/BorderedPositivity.lean",
+      "executable_token_sha256": "a42cea55cc4afd1606945dee7acfa26b9a9386272781e130ebf2d32b70a333bd"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/BorderedRoots.lean",
+      "executable_token_sha256": "b13338831881cd50fae7bde3fb351bda4d06ad865fda5366f5a7bb11c975812b"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/BoundaryInputs.lean",
+      "executable_token_sha256": "c5a57d251fd609f56dcc92acb9f1279b4208c5aa1bf143b65b43e84eefa7b5e7"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/CanonicalProduct.lean",
+      "executable_token_sha256": "b726b0dfb58cdce2433f4c3e5d2e18fdc2691072c7a03bfbcca1356e86a252b4"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/CoherentArrays.lean",
+      "executable_token_sha256": "41395bad3d0fae4a9d194ab59b78a687b610c8286f6bf6b78b9c16bbe2f5d54e"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/ComplexGaussianDensity.lean",
+      "executable_token_sha256": "166f608435315803ceb7c8b03a0510d492fec66a88e605b91d226920832440c0"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/ComplexRadial.lean",
+      "executable_token_sha256": "345ed336242e164dcb120d1d50509e71539e74521b3e0b4f32ecf01df80ff787"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/ComplexSquaredRadiusVolume.lean",
+      "executable_token_sha256": "ce1702f2d0dde820cf885ca0b3f5df2d00d3c369b16bf75b9e559f66fc3852b7"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/ComplexVectorVolume.lean",
+      "executable_token_sha256": "711b8857ee85d1ce387fe82c152ba4f5e198126349a40e67ddc4345f5de486c5"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/ComposedLinks.lean",
+      "executable_token_sha256": "cea1e0e7f235eb3e50c9072de7031455edaf8f19c440c61a06b6accd4eb06da6"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/Converse.lean",
+      "executable_token_sha256": "52b075bb8548b788712293dcdce23f1c2ec05b6804e0476ea514f54873be73a6"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/Coordinates.lean",
+      "executable_token_sha256": "8d7b7cd9a5c5d2e75e2936e6b2d0657a8e02a1206be08abad0da45b6d174f267"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/CubicContinuity.lean",
+      "executable_token_sha256": "34b046d272b3ab5c25654e37c716447f0a46ac635d6f0de959c9636e2dae3496"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/Definitions.lean",
+      "executable_token_sha256": "22f915a2c1496bf7f31be9e612bb3cad64d154e1d7135e6cc51bd9796946bff2"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/DiagonalDetermination.lean",
+      "executable_token_sha256": "14d4b00bc663089629c3b95cb9f0a1aae377ee49721e7354f431f5f6d817e79e"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/DirichletWeights.lean",
+      "executable_token_sha256": "db1b318a5fe6775ca688b554454054d8ad6ceba65c250ad42bb9f7461fba8d4f"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/DixonAnderson.lean",
+      "executable_token_sha256": "abef80ffb67610d3e90d3a5e6c5f724547f7db0c06f70a4e6060dd3ae17fe7cc"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/DixonAndersonDensity.lean",
+      "executable_token_sha256": "a2dc713053d78a2f7957d2cfabf7e2a0902d4c55ed59015bab43bc54d9a625f9"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/DixonAndersonResidueDensity.lean",
+      "executable_token_sha256": "cfb121198035a1851f93ced0bbfdb2d8a0c35c2ea65a98148dc980f8a1db0048"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/EnsembleApplications.lean",
+      "executable_token_sha256": "b68e926fc0c1a777f6eeec4ea9776b573dbfcbb39207f77f243368115111b70b"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/EnsembleBoundary.lean",
+      "executable_token_sha256": "f433be7704e35e5c49df848fbaae7bf8c185aff8015c82b6338395bba1e81b1a"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/EnsembleConsistencyReduction.lean",
+      "executable_token_sha256": "2c44568faa2427c5cb788e95f5fc79de58111033e5a8948c85c5f2bf1ad134de"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/EnsembleDensities.lean",
+      "executable_token_sha256": "d9483bb5a4de898c38ba322c97bdd208831f3ebb216aeae45b13913984c62bd9"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/EnsembleLaws.lean",
+      "executable_token_sha256": "68f2a502bfb5ba885218f7420bc67216dbac99525daa7edf98b01e89df933d18"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/EnsembleLebesgueLaws.lean",
+      "executable_token_sha256": "ee089d5815cb4522c85aaa35dd3c8ef3e5860579c3605b95aa22b87b1ee90d7d"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/EnsembleMatrixApplications.lean",
+      "executable_token_sha256": "bff101efd41dc92b0c5c74d8d737c733598b64a9b3deb3d5199f5c855966c50a"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/EnsembleNormalization.lean",
+      "executable_token_sha256": "9d2fa9529585a84e12d0e3999d0e0121001262e07efa13e20420f2686ef55e3e"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/EnsemblePositiveMass.lean",
+      "executable_token_sha256": "653be3fa3d86ee8c75517251b48de2effe94892639a9e4e1be5353f51e68acbe"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/EnsembleSimpleRows.lean",
+      "executable_token_sha256": "63c98065fe745351db79b0f9f356b7686f8f703d083a1689edcfdbbc1cec0d48"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/Equation8Invariance.lean",
+      "executable_token_sha256": "7cb40908914332b69995b6a7aa869e7421bbe5ef5b1e4dd969def4053a3b4594"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/Factorisation.lean",
+      "executable_token_sha256": "b27715993fba540df42058b7947337e0c2902534db37437e8374fe27e4429180"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/Fatou.lean",
+      "executable_token_sha256": "08afa549e194c71238180c3e4420405cb1143850d2fe818828ecb32c334411b7"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/FiniteMarkov.lean",
+      "executable_token_sha256": "149ccfe850cb033af67e5a2bf4842a3fc70ef836e54466b1d8676750e3693205"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/FiniteOrbital.lean",
+      "executable_token_sha256": "47ff054fd22b1ad75d28eaf907288b74fe85924b0bc5ae3cb5266f62b5f2e2cd"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/FinitePiDensity.lean",
+      "executable_token_sha256": "e6061344ed2ba8eb0bcc21d8a2bb1b8257d67d2fb6cf17e3a2dd49d1dc520a3d"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/FinitePiScaling.lean",
+      "executable_token_sha256": "de5a1c990b4eb1742581c4ba7ca66eb27f5d0979b044eef43c0d161e13ff2084"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/FiniteProductDensity.lean",
+      "executable_token_sha256": "0443359b39595ff4919b19308e06266af07ee775179cc782b3f0237c896d504d"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/Forward.lean",
+      "executable_token_sha256": "bbdc01382a2d2299a0d0f2a7fa358c0242b7c7958de32e98c20dc2a48a2452b0"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/GUEIdentification.lean",
+      "executable_token_sha256": "1e2ca059c27e1291c5e7a5345fc4f8b14cbd817c0202daf6ccde4b0541b5ac4f"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/GUEModel.lean",
+      "executable_token_sha256": "1767880881dfd00f70dda10f1d75dcdfa246a9250420ac0d4ad2d4346dcf1396"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/GammaDiagonalJointLaw.lean",
+      "executable_token_sha256": "62d5890c37d1b7d1e99fa94f0d0c84ebf0904b9c32412ec7ef29b46c7859fa27"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/GammaDiagonalLaw.lean",
+      "executable_token_sha256": "8d9891a4b5e2b44b9d7608516a503cee29057942df5e3fd6b36400692b58154e"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/GammaRootChangeVariables.lean",
+      "executable_token_sha256": "bd5950f6914e06c4927e17b2dfa0e62d5f5ba1a71e7623183d10b3a42efb85de"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/GammaRootChart.lean",
+      "executable_token_sha256": "2e192d1dd0f318cee677289ec2f930b572a5fda49384c18256de226f4a728179"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/GammaRootDerivative.lean",
+      "executable_token_sha256": "9d951bc444c7f531d7cc51b3650c54015d0d75f11c7a90039df6d241efac6364"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/GammaRootFactorization.lean",
+      "executable_token_sha256": "0d5d2c1d1ecbe00f0e529a4ebfaa228f9aa363eb49884054e6e70f8aa5b281e4"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/GammaRootIntegral.lean",
+      "executable_token_sha256": "e3dd56792447ec0b09b719eee5fd2ee20375e020aa3f5e3ecd4a40a5b856f67a"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/GammaRootJacobian.lean",
+      "executable_token_sha256": "23caa1ead82914ed6f5906313dba4c32babe27e53bb280d0842264ebb341a6e5"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/GammaRootSeparation.lean",
+      "executable_token_sha256": "3e9498f350906441fb7753f6504256080242d10589f499a59cc195fa558d348c"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/GaussianArrayModel.lean",
+      "executable_token_sha256": "9bb1f12e9f952ef689bbfa3f03967da1f480735d0f3980ef70223a10ae901396"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/GaussianAverages.lean",
+      "executable_token_sha256": "6aa17932813c40d7b6a31aa5ce3809ad049f0bb6b73055cf750ccc285b9a8539"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/GaussianCoordinates.lean",
+      "executable_token_sha256": "175a32d1318c6065d8774c1070e03cc0cd8ccd72303fc01598129a46e0f6b472"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/GaussianGammaReduction.lean",
+      "executable_token_sha256": "4e44c00dc006bb993be593a9949cc88bef8e87177715cce2de0bc0902e622e09"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/GaussianHermitianCoordinates.lean",
+      "executable_token_sha256": "72bbfabf6f86c449269704295a430838598b8d464cb77b05d46ac5ec63956bbb"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/GaussianMatrixConjugation.lean",
+      "executable_token_sha256": "3d5c0f16c65e0f80992b3d1a31455153011d82303c94a99ed7aed87ba4fc5f5b"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/GaussianRankOneMoments.lean",
+      "executable_token_sha256": "57dea0da1a6500d1810ffe2327a7b0062f459af02356b87e7b9eb3c1f83d3a66"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HaarBranchingReduction.lean",
+      "executable_token_sha256": "71daa12f00f0554810f99c32aef73cd5470613d62d47a6979693137c8a89fa25"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HaarDirichlet.lean",
+      "executable_token_sha256": "f4ee1515c0548e87b28c6824d40bf741fb2a0d3d396e2e275fed63a1233b7eaa"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HaarGaussianWeights.lean",
+      "executable_token_sha256": "3c054aa72ab6ffa92ac15b0034cca24996209759476239891410eb86953415a0"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HermitianBorder.lean",
+      "executable_token_sha256": "c19d75aaab6ccb99e8b8336752859c11af388e3ed5881cc9e888a9f2975ff4ad"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HermitianBorderSpectrum.lean",
+      "executable_token_sha256": "cb37c44e1bb7a7f80a06d03fbb94122f8d0ed6fe0fe813c51c401f776c71fb92"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HermitianBorderVolume.lean",
+      "executable_token_sha256": "7d5eaae0de64e5ffb38739452abb5382158210117021f513ef3161a75f792437"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HermitianCompression.lean",
+      "executable_token_sha256": "ddc3ea3edf2cfce079ebc29df46d2d171870e3ab064a659c4beaa94eab8a4ef8"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HermitianEntryCoordinates.lean",
+      "executable_token_sha256": "8a480e2d9717809804f0813b7a99eca15dff0f47012985d772686ceea16cf33a"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HermitianGaussianDensity.lean",
+      "executable_token_sha256": "3b23bf7bc1886b17654e1df439c66be64f36a433844d4497e97e4d27a7b59bae"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HermitianGaussianEntryLaw.lean",
+      "executable_token_sha256": "a0761b0150067593a25e2ba6b0b1c171441684a75d4e4892ae6f2c41c47c6f3c"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HermitianInverseJacobian.lean",
+      "executable_token_sha256": "2501127766b9e12931de3d8e21c3f470ebe10ee02b81a5f72c6019416aaca001"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HermitianInverseSpectrum.lean",
+      "executable_token_sha256": "f50600c339da9401f195cca640d1c20f5d40ed27dfe3676afd5c095f08f1a254"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HermitianLebesgueInvariance.lean",
+      "executable_token_sha256": "72c40fe7ac25f2fd86b4f5150411d90b47294ae94e6f3e0c1874809320062e16"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HermitianOrbits.lean",
+      "executable_token_sha256": "5283d753c532ed46bf1ffb19675139dc446a568262b565eaf9060c351c202c7d"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HermitianQuadraticEnergy.lean",
+      "executable_token_sha256": "f0e65edefedcd064bb4ba5ed8c55f3cc22d3d269e7734cd9db6f10b768d5c2f8"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HermitianScaledInverse.lean",
+      "executable_token_sha256": "dd9c368c79fdb6a2b9f24e8056323cad2243cd603dc5f89d0ca8c0b444844b1e"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HermitianSpaces.lean",
+      "executable_token_sha256": "aaf174e914c3f77f56cef4dcdb8858dd379412b681f9ac97d086b31dad0c22dd"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HermitianSpectrum.lean",
+      "executable_token_sha256": "5f70ef70ed41f119f7ccb427f84cb5588d966543df8c0ac14ad13fa88868086e"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HuaArgumentBounds.lean",
+      "executable_token_sha256": "e81d0848eb2c1da4074ce7780e3371c249e0e294b88dc3959deb2cd9570c4c9c"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HuaComplexProduct.lean",
+      "executable_token_sha256": "716f4cd2a272fcfd31e7fd8f3b76efe113b4b2bff1edee23ef4243704e6d99af"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HuaIntegralFactorization.lean",
+      "executable_token_sha256": "b3d043d9900102e3cb9e9659b4a52217820d47eb1fc8a512964724310303233c"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HuaInterlacingIntegral.lean",
+      "executable_token_sha256": "65c7d38793b29eb0c5a4dc302016cb25e0760a31164d575710d55ba138806be1"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HuaPickrellAdjacentIntegral.lean",
+      "executable_token_sha256": "447400d8a1a4e3c8ebbb56d2d2f7de8a7ed5043b4fc132d35e995c37b1e3a312"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HuaPickrellCanonicalApplications.lean",
+      "executable_token_sha256": "f79763685a185ec08d494e3e10b15d2ff253be451009230b56e884800911a2f2"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HuaPickrellConsistency.lean",
+      "executable_token_sha256": "01200778ef167849cdda0984878d8b81fad7a32a6f96dcb7041e287a283ed2fa"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HuaPickrellIntegrability.lean",
+      "executable_token_sha256": "9ce5f6b7fbb8dadb30e4d85b7bd0627f00d8aabc48b9b56b1732e54f8e68091a"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HuaPickrellNormalization.lean",
+      "executable_token_sha256": "37e43968e656220dd81b221066f46b761f6132ddd20ea348febef99f59ab98b9"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HuaPickrellPowers.lean",
+      "executable_token_sha256": "571a175601ac63b9fd5d07307ab35fd8066676fe9ddedbcc5a986c22e3751413"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HuaPickrellRawTransport.lean",
+      "executable_token_sha256": "120755c9bf0e9b13bf26a7b74e1c4336050774f04d3b1d5506e4d1dedf704818"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HuaProductIdentities.lean",
+      "executable_token_sha256": "7656789c8d9d20de33c2e9170d1d302f62e47d812295d94a08e78478d1edd07a"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/HuaRootChart.lean",
+      "executable_token_sha256": "53fef7ba26e905c7a50d1620a72b5fa290b93534921e49f8b07084ca737c4d38"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/IndependentBlocks.lean",
+      "executable_token_sha256": "d31d67ad2764c4ecda99806d501588a4bf6f339b5c9b65a890b9e1d5c72d036b"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/IndependentSeries.lean",
+      "executable_token_sha256": "87b4991aba7dd56d528b01dd2722852260ffb1f4ba55d1869f53271889e1dbba"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/InfiniteConjugation.lean",
+      "executable_token_sha256": "391e8b9df33006206b39994505461781350eff2505763cbc0c0e02ce7bb1d37d"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/InfiniteOrbital.lean",
+      "executable_token_sha256": "1d6342d201eb08b25776809f97d46e8c221a91326c683e2641e5bd64497667ac"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/Injectivity.lean",
+      "executable_token_sha256": "b8b3075506638c4599f0d8ab884a0f888c1d4c162abae206a5192302bb2eeea1"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/Interlacing.lean",
+      "executable_token_sha256": "88cbe43335eeef2fbdce942a006bf4fcaea69618037a14aba4bafc98605929a1"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/InterlacingCharts.lean",
+      "executable_token_sha256": "019cd460cd56687eb055edeb788271d09b90be912b6c3344542244034f3c10a4"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/InterlacingDensityComposition.lean",
+      "executable_token_sha256": "c6d06aac79204ea4d84d0b187d640d6f52ec06bbbd937e8ed244731c8dd0eaff"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/InverseGammaIntegrability.lean",
+      "executable_token_sha256": "e5b6def8efcfbe6c15ebec8165d326d0f5fad10d852c94e2273c93612bbbabca"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/InverseLaguerreAdjacentIntegral.lean",
+      "executable_token_sha256": "ad111ba3fad23ebf1c0482cc2c3f0d1015b159875f3aa141e38017911e652872"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/InverseLaguerreCanonicalApplications.lean",
+      "executable_token_sha256": "734ca40cc2db5b524fe9e2076ccbad241a9b50d5350b8ba17be218dcd7ad195a"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/InverseLaguerreConsistency.lean",
+      "executable_token_sha256": "0449a23d3a9b6f24abad152de2417be5d4b76b823e0c2519cb62b5dfb1b24ea8"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/InverseLaguerreIntegrability.lean",
+      "executable_token_sha256": "b75bed85aef27af0324a9af1c48331ac93a939ea875211f9fdd168d3a8864103"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/InverseLaguerreNormalization.lean",
+      "executable_token_sha256": "2279beb359b75c655c52f1f7a8c8f7c5a8c8b3fd0fecb2009a84d621164e9320"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/InverseLaguerreRawTransport.lean",
+      "executable_token_sha256": "1d08d8a72956f3ada5585048b885c36effec20736561b9b959fe97ab4d337e77"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/Jets.lean",
+      "executable_token_sha256": "b824017f2af18829a927b8962e6ceda6f82638e31e7054359cd5a363306ee450"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/LaguerreChangeVariables.lean",
+      "executable_token_sha256": "986c8a581f671c12fcd8e54dc6c4c9a539fa3526145e09410551740eb909ff62"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/LaguerreCoordinates.lean",
+      "executable_token_sha256": "a6c85819b6d45e7bcab8f24413b4ea4661ff66eca9e24db39fe2f45763ad1dbf"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/LaguerreIntegralFactorization.lean",
+      "executable_token_sha256": "91ec461f5e9f61aa7d3790782e2b51f1e6a95aa0dd447faf8d3b5eae05920c29"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/LaguerreInverseWeights.lean",
+      "executable_token_sha256": "3c295614f4e8e108222a1273d665c93f409e90ee45659019e5468d3f23c146b2"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/LaguerreMatrixTransport.lean",
+      "executable_token_sha256": "2b03d6dd7c3a2a61e5d7cf9fcd3eef38c217cd9ca639599d0db13c8f486505d9"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/LaguerreProductIdentities.lean",
+      "executable_token_sha256": "b65fb13cc0e7e20ed2082406e783b6a3e445567ec6e06ff1cecf706e9378ef28"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/Majorant.lean",
+      "executable_token_sha256": "f2a2e608498c166156efbeb75203ed307735d1e016d3319b489a1cfb124e2191"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/MatrixArrays.lean",
+      "executable_token_sha256": "4faf1b17ba0fa221f4240d5857c0c0783fb0a1e9b7104dbb052b01d8c7c93b55"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/MatrixClassification.lean",
+      "executable_token_sha256": "7d7456dc9a0fa697a4367ea441091542715f4d37f2d78b064146a8115c21c333"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/MatrixCompressionLaws.lean",
+      "executable_token_sha256": "b1497c9733b28db3169a9c2e7a6497381ab9cdb56801e7c0f29b9df6e59287b0"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/MatrixCorrespondence.lean",
+      "executable_token_sha256": "c4d28e6d5961adb6606904da76127a144faadc0db15e5c4f9766b407c08190da"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/MatrixDensitySourceForm.lean",
+      "executable_token_sha256": "635ef19949573dcbb2e4d2428d78449e5e749bf8c4367ee40a8079bafff0a752"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/MatrixFiniteArrays.lean",
+      "executable_token_sha256": "6259e0ef5d07da37e76c0ff4d4e07dd10664ee53dc397352675e67af9f0a77cf"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/MatrixLebesgueSourceDensities.lean",
+      "executable_token_sha256": "5ba07b23b55d13ff09b06d870e75b3aa8f375200e8a694a822d49e2fc0c80d26"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/MatrixOrbital.lean",
+      "executable_token_sha256": "476e95ac9f10f386626b52bbb852c275a4a2f16dc7b5eaa889fffa0086cadc07"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/MatrixProjective.lean",
+      "executable_token_sha256": "df10c9ebabf5f12150170caf6e392d1ef34d14d6048a17f1b4a0601c0b6f3570"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/MatrixRealisation.lean",
+      "executable_token_sha256": "f85c464114e21fdce551a3d4847b725c97f9dbc791e00e092d59a83a554b1234"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/MatrixSpectralIdentities.lean",
+      "executable_token_sha256": "92a483e8360d0b05b83c3381d7164c10db78b864d76914d18d3587b0a367a597"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/MixedGammaIntegral.lean",
+      "executable_token_sha256": "5abae5b3ba392767110ac9ea01dde781cb961a1003c0071868fa8da216257303"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/NeretinLaguerreIntegral.lean",
+      "executable_token_sha256": "f6aa5168b20535f7a2fb3f05e28ece9a5a315ecdc9eb30aa2b070f04bfd9a6bd"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/NormalizedEnsembleApplications.lean",
+      "executable_token_sha256": "d70b3b03831c5474663877a057a3b0207a581ce2302062dc235ac5f8aae22a6d"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/OrbitalPolynomial.lean",
+      "executable_token_sha256": "2af0a76b69b03ae78627051436b4bb868a4bf887702598392a53afa9d36175ed"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/OrbitalProjective.lean",
+      "executable_token_sha256": "449a7b0c9e309f793fb1381ad459a1586e94e55aa9c45e0c44fed9dc35091a4d"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/OrbitalResidues.lean",
+      "executable_token_sha256": "4dd0fd3ec6a066d35ea0bd2f0efcebe39b3bedd4aa50f324e6a230e84812ec46"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/OrbitalRootMap.lean",
+      "executable_token_sha256": "21807ff2721f1e90ff6b52124f6cb4ad5d4541d3f716c4c745fc93e31afd2f10"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/OrbitalRoots.lean",
+      "executable_token_sha256": "e065c1c6aea520265477e36d9ef2f955974004db66b24699ed7cad10854c53d7"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/OrbitalTrace.lean",
+      "executable_token_sha256": "bcb16ab2cad0de9a1adc3093ff6ecf4edb37f43fb7e2c2befd9d7c509cc42f3e"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/ParameterFunctions.lean",
+      "executable_token_sha256": "2b5e5cbf55c2b45f2b3b2a8e115cc5e5c1b5ada1a162c8687bd3d6ba145319da"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/ParameterRecovery.lean",
+      "executable_token_sha256": "d34d5b67f4850ce67681633f3788758ae0b3bfd1163a4f7db1023d6fe5715f61"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/PositiveHermitianLebesgue.lean",
+      "executable_token_sha256": "14c8cb03b85f4985678638b30b8c4bcb20b59e1ce073ad41af7a0bb07da8054e"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/PositiveZeros.lean",
+      "executable_token_sha256": "5c3878b37710564c5aa609e96b1e9ba4d38b364c2e2e611179e8e4c1a045465f"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/Proposition25.lean",
+      "executable_token_sha256": "602c7e933c3d599706275b345d27b6417b599ebcd6249f90c2126a86f1a4def5"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/Proposition56.lean",
+      "executable_token_sha256": "ec62ae35de56b70e8819561e5896a1952be85d908bb6565ce62c5b5fd82a3478"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/PureBoundaryIdentification.lean",
+      "executable_token_sha256": "ccb65a2378e070cb7438c97fe8b0f09d5bd7dc381a872e1963821e459be01dc1"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/QuadraticProduct.lean",
+      "executable_token_sha256": "f75a3a654b751b54aa33829a6492036fda1a1a68d915ed727256996f93344f10"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/RadialSquare.lean",
+      "executable_token_sha256": "0edefaa0af60797a3de03fe0e44fe7b2ff2c5fc827fe3afd9960868cdfec455d"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/RankOneConvergence.lean",
+      "executable_token_sha256": "490e7d656efccaafd8bee8547f9ce0cb2e6a8c2a09e58d6f6ddcaf4f64467c94"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/RankOneInvariance.lean",
+      "executable_token_sha256": "247c0573ad4708dd454511699d2a6a18efff84f1e752174571508174e152a769"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/RankOneModel.lean",
+      "executable_token_sha256": "77dbb286a7344704d21cff0776b25f4fbb8a26e8c7c52a28743a6ca2724aaa9f"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/RankOneSeriesInvariance.lean",
+      "executable_token_sha256": "903796be682abb6dbf77190645c1176636585b401060b3454c52e445fcb5b910"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/ReciprocalInterlacing.lean",
+      "executable_token_sha256": "c56ec8a08b34c97fa2be501bf595fda9415a92fcadf161b08912f2cd88adaaa6"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/ReciprocalLaguerreIntegral.lean",
+      "executable_token_sha256": "a57547efad7745f4e819ff19806d4f5f89144b7b2300b5ba104ee51fd23ae553"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/ReciprocalLaguerreWeight.lean",
+      "executable_token_sha256": "b536040e79d52393b9cd29a727caa805bebe1f5d5d558d53ff9494484ca5d06b"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/ReciprocalProducts.lean",
+      "executable_token_sha256": "04a6fb5e16da6615ec3ce2873a5d68c29507fa20e01f25210acba90dabb74b02"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/RenormalizedPolynomials.lean",
+      "executable_token_sha256": "815cbfd9a3c7b9e5a1e6266502625f52148f6a29ae74a3379bf25ee50740b38e"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/ResidueProduct.lean",
+      "executable_token_sha256": "cabda6b48cefe07c0d9e925bc8e179a156a6dbc40050bda06b925215f166b697"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/ReverseResidues.lean",
+      "executable_token_sha256": "8208abcc97cebed4d16ec40e587ccc6e485ab69d8456ab9f56d461f180f543a8"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/ReverseRootChart.lean",
+      "executable_token_sha256": "56c7618a093434f1ec530739c58e87a2769027705e09f39b2cfa2be7e05b6918"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/ReverseRootDerivative.lean",
+      "executable_token_sha256": "cff2875803faef24ee0624805cf404e11f9d755c0602b29b73394c5f59a32e10"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/ReverseRootJacobian.lean",
+      "executable_token_sha256": "1696e131b56e76566378783c8fb7387ad6ada7660608888379d0240751c9e707"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/RootCoefficientJacobian.lean",
+      "executable_token_sha256": "c074ddfb1b4ef6dbf097f8f7c7814124192af6dc6b494881e05bdc5ee8b83bef"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/RowCoordinates.lean",
+      "executable_token_sha256": "75e349717b840fa141a3591a6ab36e832958027ebb47035cc2c26c1fbe15ee3b"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/SFiniteMatrixClassification.lean",
+      "executable_token_sha256": "b2e2bfd2ed2ae830a80a6d4b1246d90b59ed1728a4411370e410d6e3fee340a1"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/ScaledInverseDensityTransport.lean",
+      "executable_token_sha256": "baab9b5c0cb13e11662a6a28b7b9e8b59ae5135a6b11c98e112218353d47f4be"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/ScaledInverseJacobianAlgebra.lean",
+      "executable_token_sha256": "26018d180f3d75ae8df7434c379f23364a70517ad9273a42aaffa4fe13aff43b"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/ScaledReciprocalChart.lean",
+      "executable_token_sha256": "048a8e629ca917facd44704a4340dd0a800ca5367073be11cd8c1f1c711e8000"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/SphereOrbit.lean",
+      "executable_token_sha256": "cad0711b66cf0c6222c40cc44c74cfa7b893bc1d2864ccb6add610fd9937b6f3"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/Split.lean",
+      "executable_token_sha256": "7aa3a5496e48d5ea413c4d97fa22a777f8ac6be6a688bc654ca921561fcfa1a3"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/StandardComplexDensity.lean",
+      "executable_token_sha256": "40bb2579d184f537bd2cab27d91cf33250299a45a317ba9579b4d004fa6cb510"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/StandardGaussianVectors.lean",
+      "executable_token_sha256": "1f3b79ef0987091d8da211f403a17f58c6cbe390f4b7c7620dff3ec7e68cb724"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/StateSpaces.lean",
+      "executable_token_sha256": "1e378a73b5b3889447197f004b74514ded66ba175819e2156f56b1eb4927e1c8"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/StrictInterlacing.lean",
+      "executable_token_sha256": "a601e1724e688ca06cef31d18d7e1d68217182ffb27d601ef3cf382b0820ba42"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/StrictOrbitalRoots.lean",
+      "executable_token_sha256": "396eeb6f4d7ae08d22258acab726ddc3dc8c7040a687b439857336874ac9ef97"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/Tail.lean",
+      "executable_token_sha256": "d36ebd507051917a40b95b77ed29cf2ac45bcb36d2e1ce94a3790ac6271bf200"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/TailMarkov.lean",
+      "executable_token_sha256": "ec58a704de1e7f58567fc5518b35c49789333294234d91f97e37c9eb45d1a310"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/Theorem31.lean",
+      "executable_token_sha256": "efdce00a2ef071f7879d5aafb5b234374c925fbf78280b6741944ff573805609"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/Theorem43.lean",
+      "executable_token_sha256": "2d6708c0617bea1ddd670b67dc2c529bfeb3c56de2e30c3ec74db9934041f647"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/UnitaryDirectedSystem.lean",
+      "executable_token_sha256": "9ea054daddbfe3fa47433319b25635be95702fd507d3a2dbd71de7980d190e3c"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/UnitaryExtension.lean",
+      "executable_token_sha256": "5736f84907d264f36198a81bea0d6f7f039215198a6ec393a88093bb65fa3e44"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/UnitaryGaussian.lean",
+      "executable_token_sha256": "d942cfc649440b7c0f2a21f0e704386e41052ec4ec8814702fc6882dd6aa090f"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/UnitaryHaar.lean",
+      "executable_token_sha256": "018e3af77360ce11c527d5e828e761581457710c4a96828d09e3789c21933ef2"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/UnitaryInfinityApplications.lean",
+      "executable_token_sha256": "73665636a3f7954f4cc4048bf1cc3a05b953e9d4875779953d44eb5645494356"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/UnitaryInfinityInvariance.lean",
+      "executable_token_sha256": "5de60fcf536b34df607a969e69e5d702e8e729f580547bf84883d03803ad9331"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/UnitaryRows.lean",
+      "executable_token_sha256": "8dd1a6d2b46597e2376766409fb97ab6ec653b22bf817e0309d1cd541f21d525"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/UpperGaussianIndependence.lean",
+      "executable_token_sha256": "28cf652a9b2c2f0c1f5bdf57905f9214d280b5ab2f017b0b8c60cd331d059ea4"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/VandermondeBound.lean",
+      "executable_token_sha256": "f5513d6db0b1d69115cb7e8f007724de1d8b252a46297ab65f994d863e9a04b3"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/WeakInvariance.lean",
+      "executable_token_sha256": "7e4d06091a262371e2ebd754ba37d039b82cd72b3d32771276c9069bc02fb29e"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/WeylBorderConjugation.lean",
+      "executable_token_sha256": "2554774e89c361ea1710fc8c5d2a2ce20082ea5188b10bf6057042e6c18f9b4f"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/WeylBorderIntegral.lean",
+      "executable_token_sha256": "0d2e3041c546e01f19c63496ca05158c1f2bf557610c017f15e7bfa3f39b0dc8"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/WeylChamberMeasure.lean",
+      "executable_token_sha256": "bd8e27760dcd6e2b283445a5ba74c4ade3cde47c1f50293c0b85dd847fcc23d6"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/WeylConstant.lean",
+      "executable_token_sha256": "041ec903f51074cb6e9dde2952297d28e80d2d2c88e9eeb4f760b4214a3507c7"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/WeylInterlacingIntegral.lean",
+      "executable_token_sha256": "ac8475000421bb3a7cbbb93165b00ed7bc3ff1f5a9f6bfe4a5b4dd5f6be48470"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/WeylReverseChart.lean",
+      "executable_token_sha256": "74888a2bd1531a128b421f8dbac9815ecb8118908279bbf8aa6601a650ef8a3a"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/WeylSpectralFormula.lean",
+      "executable_token_sha256": "6370e401dc4d38b91f36b36060d069b063d83b046b7f51df6380848270c8dd3a"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/WeylSpectralStep.lean",
+      "executable_token_sha256": "4ab18cd6a263cc4ba76a3758459b28a0ab2a0c1026c3e9b94cb2331a0f0276e7"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/WeylTonelli.lean",
+      "executable_token_sha256": "4c5c206def11d473344a6894c2fdc50590970467f85bf9ef9b5c7b3455277e33"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/WeylWeightedLaws.lean",
+      "executable_token_sha256": "e3b73a6518a46e6466090ec8d4c23b5fcd98d5be9e79e6d80527fcd462cd84a6"
+    },
+    {
+      "path": "vendor/RandomEntire/OV/Zeros.lean",
+      "executable_token_sha256": "f514e438c31b36066ea97e991fb1ea67849b8e59089c350b9ded87e841042c4a"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/BesselReduction.lean",
+      "executable_token_sha256": "d65f07e9fbcb3a49b463b19f1e38a0cb7a2b709388c658b967be8f51727ac54e"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/ConditionalArrayLaw.lean",
+      "executable_token_sha256": "8c10ada5ec8205383943cc62d51043a41840066c003cd5e5d999c9790fd768b4"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/ConditionalBottomLaw.lean",
+      "executable_token_sha256": "57d855168636abef6d16d2a641e83e9bf5282cfb5697394add9d8a1d4e3b4391"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/ConsumerExports.lean",
+      "executable_token_sha256": "8354745b582e9b366292bcbf33edea214509bef9655d0de7081ad8e915d8c00f"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/DixonAnderson.lean",
+      "executable_token_sha256": "4a913115cc58323e33b0be3b72886bad27a58ab39f438e37975139f145fcb4bc"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/ExtremalConditionalAE.lean",
+      "executable_token_sha256": "68a053a9359625a1605e5b5a07e1f73b8e825c5a162478a4883e2175172c0580"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/ExtremalConditionalLimits.lean",
+      "executable_token_sha256": "b2f9d09ac9b83f2473d98cf18210e3dba5c8007343db373b9862104e762b19d9"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/ExtremalDisintegration.lean",
+      "executable_token_sha256": "6c11aeb5b7bdfea500e8d2e038af37ad605ae8f3fa7af4887f068acfbfaeed3d"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/ExtremalOrbitalLimit.lean",
+      "executable_token_sha256": "0813d9c233839de0836ee836624c38495db2df5c8b0bb1dfc659e825d9d17665"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/FiniteBottomDirichlet.lean",
+      "executable_token_sha256": "e518415ee77931fdc7d6f18055db3d5b02f16875342bbaa502754b11bf9ea8af"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/FiniteCoherentOV.lean",
+      "executable_token_sha256": "6cb3a3443bacfe3678c31d40b955ab61d59ddc7082c4b267c1585535f2a9de38"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/FiniteMixtureReduction.lean",
+      "executable_token_sha256": "b6635e56de19e68f2225678668b28a50d7af6258270fa3b94d3796211f8ab095"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/FiniteOVReduction.lean",
+      "executable_token_sha256": "c11f0250b7791e1a41f60eacc39a3c8d3ee76bce06b66da7ba722a50203129bc"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/FinitePureMeasurableLimit.lean",
+      "executable_token_sha256": "3f423695ba2904ca542f9544ec863eb36121bc21ad46c77727a1e5aeb622a31c"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/IIDBoundaryReduction.lean",
+      "executable_token_sha256": "a5c22c169f48ac963948d1caf45ce81b6378acf1bafb7503ac8a6d2f89f49c93"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/IIDDiagonalClassification.lean",
+      "executable_token_sha256": "13e4cf3565d5ca55ab6375e01e83bfbb28fb5b54245f7f637f3a69b6a439c108"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/IIDDiagonalUniqueness.lean",
+      "executable_token_sha256": "7be4a981ca300e0fd9f50ce3845ebef396b592c72efd6e564db63b66d818fdcc"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/InfinityBoundaryMap.lean",
+      "executable_token_sha256": "b91d8989c9458b263be58370358cd42b534ac606482945197d0d2e8d58905e40"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/InfinityClassification.lean",
+      "executable_token_sha256": "3b267c88c7abfe96730acdd420fbf79d7214a44fca09baf84a0f83a245776061"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/InfinityCoherence.lean",
+      "executable_token_sha256": "83ffcd9300a43ebe422d509c014407cd8aa5c24743954e4a8eb738abc99bd426"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/InfinityDiagonal.lean",
+      "executable_token_sha256": "b940bd6f6ace92aad45ff3acf747fa17a9b6d9f3caf0fc3d6fb4c428f30c16d7"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/InfinityLinks.lean",
+      "executable_token_sha256": "02fa4b98aae3983f2743eade7348a6f9f6064cd339ff99c67207c1164746fc54"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/InfinityMixture.lean",
+      "executable_token_sha256": "d2c276a53a88e16e2ec921417a7e2e26bbd1e7d6e91c4fd2d3f26a365b44d6c7"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/InfinityRecovery.lean",
+      "executable_token_sha256": "dfafc376c5e87739a00c2f02958d56991e310f23bb132306a90482f3c6f29340"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/JointDiagonalCharacteristic.lean",
+      "executable_token_sha256": "58f4828c4db451cef21ab89bcd19c068becc675914931f2bd5811792c39e4e65"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/JointDiagonalClassification.lean",
+      "executable_token_sha256": "ac6ac06b0d5c5e430a0c910b34097f8cf4413d3ae847cbc9b03967e734dd4d7a"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/JointDiagonalExtremality.lean",
+      "executable_token_sha256": "5b92204400e22d4b1965db40d78eb73cf43ac225559f2513b67a3868366c168f"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/JointDiagonalInjectivity.lean",
+      "executable_token_sha256": "c43b24bb82c9ac79bd5deb90faabc17305b3a04d1084cbb092da963f40e5564a"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/JointDiagonalLimits.lean",
+      "executable_token_sha256": "b0f0e959d3070e3fd0fc7b7265c7c4707491ce367cf9015c92f66da3c9abdf15"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/MainResults.lean",
+      "executable_token_sha256": "daea990cb1fc6f3ea1e1f8e88ff00fc30f8ee83f05acd77086e98229dccd5408"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/MixtureConstruction.lean",
+      "executable_token_sha256": "ac5f7a6012f7bb37443bb71d9306a03d4e748247126334e46d981dae56446145"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/MixtureRecovery.lean",
+      "executable_token_sha256": "47df4682839a92431785e27c33b36ecf2fe576219cfd1c47564024cef0cab4e2"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/OV.lean",
+      "executable_token_sha256": "9cb6aab074193c5f866c2f6aa0c8e3277b1d4e97e1f78e8003bbb70e90000600"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/OrbitalLimitExtremality.lean",
+      "executable_token_sha256": "aab0bd33eb994d45a45de3161e67c06e92d38ba9008923ec6d5ee3bdc6e96732"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/OrbitalPrefixSubsequence.lean",
+      "executable_token_sha256": "981adf45c168e8df957f4c1dd31fca1256a6e9972cacaeb814e533db4b998768"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/OrbitalSubsequenceDiagonals.lean",
+      "executable_token_sha256": "888edea80c0fd429e326a8033ab82305cb0168381dcdb5d12c4d42c1042208a7"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/OrbitalSubsequentialLimit.lean",
+      "executable_token_sha256": "26a28958e96fbe8dfcd92df32efaddeeaca6be37c27384f6c215e4a9e7a8536a"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/OrbitalSubsubsequence.lean",
+      "executable_token_sha256": "a5fdd9022913fffe858f3b8f19f8848e995e75e10004e3f48af7c2a2bb100a69"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/PairFourierLimit.lean",
+      "executable_token_sha256": "5edaec2bb83e876ce3f74f449a81a9c8de8f859bbcf20bafff6478d5d0ec9144"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/PairJointDiagonalReduction.lean",
+      "executable_token_sha256": "b1d680426b42c35c4655a965e522754daf540c8896a4ce7f636769a986a6daa6"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/TailBoundaryMap.lean",
+      "executable_token_sha256": "084e8947273b9e1396c88f2877734d31cc5ce52f5efaab84e2ef4db3a1c89cfd"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Boundary/TailExtremality.lean",
+      "executable_token_sha256": "fffdf9237a353d447ceb61a0cbf51c3b7c5fabdff2a7d4a9ef0cea8ad0de1226"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Draft/Consumer.lean",
+      "executable_token_sha256": "871183ee746f36f75b23d09e53fe37f2f66735e3e3134219d1907a0737997299"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Draft/Definitions.lean",
+      "executable_token_sha256": "da8216456798dc4f4a7a614912b4f931db6d6804104135318b3227925012db51"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Draft/Statements.lean",
+      "executable_token_sha256": "53a43eba05ec66321c06c8dd404e8ebe24d97ff2f59ed72a412fd30a376e6ff4"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/AlmostSureWeakConvergence.lean",
+      "executable_token_sha256": "d47b6c227779550c2b0b1e4519c728d1703cb427941504051df6f8595001584a"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/AnalyticDunklGermAlgebra.lean",
+      "executable_token_sha256": "4e8dc2598e3f91ae6bbfcc6a982b3b604ebd894efb958457b30efb6e151cec14"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/AnalyticDunklGermJets.lean",
+      "executable_token_sha256": "45e4b64015b4c39a616f1e51ceacfd34c0df9a86eded85e05c5d0f9e80a63092"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/AnalyticDunklGerms.lean",
+      "executable_token_sha256": "5a58347d354133510d567aca13f9147888ba5e6dcfc38e040c9a681c9ea15d29"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/AnalyticDunklPowerSeries.lean",
+      "executable_token_sha256": "8ddd3f7335f52a1858c7933a1bfbd9b42f050bf4fc061175fe3554eabf5337a3"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/AnalyticGermCoefficients.lean",
+      "executable_token_sha256": "9fccd049e296ae5f116a1967547042b6a1adce8381371a22f1684024755c5ed4"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/AnalyticGermEvaluation.lean",
+      "executable_token_sha256": "3776fc25cce5643a1ecbcbeb9fc4d5eb1c1a9d041ff6bd9bc34182199e15ce8c"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/AnalyticPolynomialDerivative.lean",
+      "executable_token_sha256": "93aa350d69284af2efecf0f7150e1d2885dab9b2b686633b23cb6027f11d5fbd"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/AnalyticPolynomialExpansion.lean",
+      "executable_token_sha256": "2cd85a1352291fbdfde1240c004a849e292e7df4d71bc5ff9372b42b4180440a"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/AnalyticPolynomialSymmetry.lean",
+      "executable_token_sha256": "b21d8abe69ac7af7c7fd6c0245c8646fc096089f5e9a8a1c47d335f8d3dce716"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/AnalyticSwapGerm.lean",
+      "executable_token_sha256": "1cea4fd4334a3c83b74c645f71acfbf7718e6fd863b57f727498b76e8da5b533"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/AnalyticSwapPolynomialCoefficients.lean",
+      "executable_token_sha256": "34297f19647d15349350364799b90e82f51641a2b8d1ba3d3d4f58037736c889"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/AnalyticSwapPowerSeries.lean",
+      "executable_token_sha256": "624756ce11dec15aec4825e40e77514bd5b49f6d270bd659c9a952d196ca324f"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/BoundaryPowerSums.lean",
+      "executable_token_sha256": "eeadaea0cdcc159542c526c6f2419050ad80954619f08b13211532a656ac7882"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/CanonicalCoefficients.lean",
+      "executable_token_sha256": "dae3ef3e0e0269bba2c1e25e208a3161941056ae80deb741936c77e6a19a9ad4"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/CharacteristicProducts.lean",
+      "executable_token_sha256": "e75487ec7df982516dee1a692631ec6c9e59a4bfad8ff3a2474d98bb3661515b"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/CoherentCorrespondence.lean",
+      "executable_token_sha256": "c384173afeaeb3a47f83f9972a2e47565a0fc47fcfa9f7db3e339a733c36b564"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/CoherentDiagonalExchangeability.lean",
+      "executable_token_sha256": "3e128313241ee574688a718e659956bab7ac2de69176e7032ba571c85caed794"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/CoherentExtension.lean",
+      "executable_token_sha256": "38370549fd1e035ca791a6ea554c882847e74d4bfe69b095929ef61d43eb406b"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/CoherentExtremality.lean",
+      "executable_token_sha256": "4bd9caac9a10362d1d00aeb7166ab3fea6bceaabb7c2d654170309d1c84fbf2b"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/CoherentPolynomialIntegrability.lean",
+      "executable_token_sha256": "96cf670843df51104763c591dd4b00e78d8a491d2729a08df6013bb50c738c38"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/CoherentPolynomialMomentRecovery.lean",
+      "executable_token_sha256": "c155acca818c37c40a53166bb5db65e4c60a995ea1e76e28cbf42f655a4e06a5"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/CoherentRowExponentialMoments.lean",
+      "executable_token_sha256": "2018b93d9a423071e3c396ca306756af081aac6079e228c5d5f3045ef3e34284"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/CompactMomentUniqueness.lean",
+      "executable_token_sha256": "39694d4187a3eeaf50f8f9230fa42287d3d00f6fe396c9cdda023dd06f470ede"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/ComplexLaplaceConvergence.lean",
+      "executable_token_sha256": "e5b1ba9548ba58028e3d412e6a51df48bdf89a54fb9d761436d590150ea03050"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/ConditionalKernelIdempotence.lean",
+      "executable_token_sha256": "7f55bdf4cfaff2f807bf03e98d0911b227dbc41be8916a9f1f98f75e5df4e8dd"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/ConditionalKernelMap.lean",
+      "executable_token_sha256": "fac90a89cee2fea600b8cc6e982180cc369c0c0f3ac4fa045c110159c76802f9"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DeletionEvaluation.lean",
+      "executable_token_sha256": "e6dcb21bd0b2f173ef6d5daa388398c92444428cb243c13498b25f55971bec7c"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DiagonalCharacteristic.lean",
+      "executable_token_sha256": "98cefe339dc1fdaab9c72d7d2646d0ae84afc71cc6448e66adb916d93e40ed95"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DiagonalContinuity.lean",
+      "executable_token_sha256": "6329b28677663c35efb2a27a6e51486b1f2ff2eee2c5068f9b7c4a3054ac99b4"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DiagonalFourthMoments.lean",
+      "executable_token_sha256": "701472f583dd9b55329a7f9c9328f8fc7c2fa39f61b4a3de3c679c58dce0e502"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DiagonalIdentifiability.lean",
+      "executable_token_sha256": "3fa7b552043305b2b815a17c59b95b7820338a51df9e72511402b5eb0ca6c1a5"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DiagonalKernel.lean",
+      "executable_token_sha256": "af88db1a8c878e7f489ce7a257f6bd9e6db33e9345142406cba7f3aff3fd7c39"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DiagonalLaplace.lean",
+      "executable_token_sha256": "393f3f886590f16b603aca4b235da1cbf29ba5d5872141671b9813fbfe1b2e16"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DiagonalMoments.lean",
+      "executable_token_sha256": "8fdac4aaf47cc78cbfbc5a03a100df28f4b9b0896a6268c696e102ec391d95b8"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DiagonalPowerSeries.lean",
+      "executable_token_sha256": "cf0404fafc04f4c47db84c632b06912ed346a83f9197bd352f8022b22f632a01"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DirichletDensity.lean",
+      "executable_token_sha256": "2c7db432caa022d02d663bf1b60e9362b59d362ef90eecb5cf44456e6a26ed55"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DirichletDuality.lean",
+      "executable_token_sha256": "ea068461406503189b4c705a9f421a718e6c60bc407858795773f7dea7c9da7d"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DirichletGammaCharacteristicApproximation.lean",
+      "executable_token_sha256": "7df8faa4c347cb1354a17b924d612241b8c2868f797a8f17cd32334a01531071"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DirichletMoments.lean",
+      "executable_token_sha256": "fdaec9438bf95db06edcb6517f07a203f0fd140c0a8230b12942068709810973"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DirichletPolynomialMoments.lean",
+      "executable_token_sha256": "12b700024c53da24926f5a503793a632f71c9f41e27ad01ccb40dcccf8d74bbf"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DirichletTraceBranching.lean",
+      "executable_token_sha256": "d972aaae4b2b2623a1176b87cbdec85ce175fcde78e74d9c0126ef33dc7bf967"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DirichletTraceCoherence.lean",
+      "executable_token_sha256": "57eb6c6d0dd297e45795de497147eb7cd600b3c23963ae32bde5ebde7779fc0d"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DirichletTraceKernel.lean",
+      "executable_token_sha256": "beefb28c0d67f0265d6d84f34ee3f45379f43e08cddb8a51bd16345373902980"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DirichletWeights.lean",
+      "executable_token_sha256": "e011fd509f4037fa2357fa170e821ab3f8b8d1eeaa11a04d0c46bbf283b22914"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DixonAndersonBesselBranching.lean",
+      "executable_token_sha256": "e0cff5e41c2c31875e7ee1437812d0a28d61d9f456509df986f6b717fda11613"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DixonAndersonConstruction.lean",
+      "executable_token_sha256": "3d9b4fed35f70e890d2d49cc9a57afe209ed1dc89308997aa20bfc7dca418aa5"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DixonAndersonDensity.lean",
+      "executable_token_sha256": "9d7afc43f6c973a09f51304d799726387f3c68007ebb28661627d663373d1615"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DixonAndersonDunklIntertwining.lean",
+      "executable_token_sha256": "e11c31200d11cdcca2f174b8c63edea0a3308c7711e7dc8de5bbfc35f9586c16"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DixonAndersonPolynomialHomogeneity.lean",
+      "executable_token_sha256": "b38ed69cc6152a938daa5f322000ee814dbed1e9148238aae4dcb2891ebecf06"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DixonAndersonPolynomialImage.lean",
+      "executable_token_sha256": "08fbce3aaefa06a3e06f0039d32bc4419d45aed2eae25a5dbd11e0aad07a93c5"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DixonAndersonPolynomialLinearMap.lean",
+      "executable_token_sha256": "cade790747b3bf39131326b439eff4ecf05b2b97caf852ce4bfdfb71bdec949b"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DixonAndersonPowerSumIntertwining.lean",
+      "executable_token_sha256": "35448bfc314e81423acce46de03db1b37ba9bba1c69aa56ae394d1f0948c0915"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DixonAndersonSymmetricPolynomialIntertwining.lean",
+      "executable_token_sha256": "f301f5b7bd8bb8e0c977637d7ce22e031106e327cb55b2a69f4359e3f286e60a"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DixonAndersonSymmetricTaylorBranching.lean",
+      "executable_token_sha256": "9a22bad344f7d5caef776136e2ffa9193eece72405daaeb5c15c6b8eadbf3f8a"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DownRowKernel.lean",
+      "executable_token_sha256": "1c6c6acafe55299f9ba91f45638b1e70d3a2fb57168d6cd70d90cf265288f1ef"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklAnalyticEigenContinuation.lean",
+      "executable_token_sha256": "16c857142229fa6f6dd185652b152669fb4f40074fa7f6ed2d0ec5bbe986c250"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklAnalyticEuler.lean",
+      "executable_token_sha256": "8cd81449b9c4ddafad9b76cab4d62391a9cd3a5194457df55283057e525cf14b"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklAnalyticLinearity.lean",
+      "executable_token_sha256": "90d5c163a4d2bfa4b5eb029469c760e73a8c925a0b14a2b6608bace7f97fdeae"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklComplexEulerBound.lean",
+      "executable_token_sha256": "12048d0c9ba7faa6672e4058c660adb0ca0793b9660fe4b9f93ae0d8b16a5058"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklComplexKernel.lean",
+      "executable_token_sha256": "775f3e32e50292c3b20a4b273e3d71550144b1f00a138a5dbc324993f8df9a89"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklComplexPairing.lean",
+      "executable_token_sha256": "164b70616257a540998f9242e1c67349ee7dc1d931451664025fc5d8988edc87"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklComplexPolynomialEvaluation.lean",
+      "executable_token_sha256": "03daf9a913b3410cb1e4ffee177a435822c7a70ea5f85c6b0d1d0ed0570895b5"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklComplexSpectralCovariance.lean",
+      "executable_token_sha256": "7f1e0eaa92905f911a73b1cd9714ddd32d8c52e3d1a8453d826fad8c24e1228a"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklComplexSpectralEigenfunction.lean",
+      "executable_token_sha256": "548194011f4905b11fc4e8684f7510fdd8477816a2d43cc054fedd3a8f08c628"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklComplexSpectralKernel.lean",
+      "executable_token_sha256": "bdd541b9fdd94c6154740381e6e9b1fb71271500cd2c174626f4aa0be7e39bbf"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklComplexSpectralTaylor.lean",
+      "executable_token_sha256": "b85566366824d77627d640e13b4d56bb2ce06bd8b1a919ee8e45b16abfaceb4f"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklComplexification.lean",
+      "executable_token_sha256": "f4d047f55749f9af9b3a12af5c6482490668ded80e1b62acb70ce6a7b4294ba6"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklDegree.lean",
+      "executable_token_sha256": "8ea4749ed14b09415e156849c02765b0c0c57a417ecc68b02ac229d9cba12659"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklDividedDifferenceIntegral.lean",
+      "executable_token_sha256": "6a81a7bb8ac53adb5d2ef8bc87ef7579ae519e5525888b987852e0f24aa31841"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklEuler.lean",
+      "executable_token_sha256": "fe298f9239e3aac1ce111792ba34e2236e9c5f4cf53ee280f1216382d5ea1e97"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklEulerBound.lean",
+      "executable_token_sha256": "79a6c71f617593a87a8ef224eef98c40bdf7155cd09c9d3a9698d8e03cbe69db"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklGradedPairing.lean",
+      "executable_token_sha256": "0785a43f19794ee724173ba6fd3b6b4f5bf567c423439f718b9c485dd85d7df3"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklHomogeneous.lean",
+      "executable_token_sha256": "b50e87de842dfcbbd1d8e2857a772e448b5b706ae147edfa414e7398a2f3f4aa"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklHomogeneousTaylor.lean",
+      "executable_token_sha256": "74e5cd26b7923d83cf1be752c73ac36c0ef05a570c014e5ceaf8893b8b4c7e25"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklImaginaryAxisBound.lean",
+      "executable_token_sha256": "78bfb58afdeada3a89b3d2accd984d641796e9f35633206ae5517eb82200631b"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklKernelPowerSeries.lean",
+      "executable_token_sha256": "3f1c72faee76f2ae14b3842e4d3d3d1ae2e6e09560afabeed3416035fc170863"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklKernelTranslation.lean",
+      "executable_token_sha256": "32c49f4335c43866323a49a6ae59d370a0b849d2047a027ed36c761009b3608d"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklKernelUniqueness.lean",
+      "executable_token_sha256": "948fefc3338b93449a00f6d29f33841a04fbb01e10b27b6f21b78f384668a160"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklPairing.lean",
+      "executable_token_sha256": "78445736e0b759d92327aeb6b20a415c27352ef815c7657bdf034f10e4984db1"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklPairingSymmetry.lean",
+      "executable_token_sha256": "0afb44f0066d1394d959bcd538a58217a6e9f8e8d34fafe1822e296a34994f2f"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklPolynomial.lean",
+      "executable_token_sha256": "2ac284c1259d0a2d4a107e480cf60df2669c2a374caea776476793595556e105"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklPolynomialEvaluation.lean",
+      "executable_token_sha256": "58046fa036285b0edfe60883ee4e3164330683bdeb692df9c97ea573a0c9b54c"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklRadialPolynomialOperators.lean",
+      "executable_token_sha256": "8a44aa8b64c753ec72ad0276ffd66d024d0b8afc4246c9642f0e34abf6c657bb"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklRegularLocus.lean",
+      "executable_token_sha256": "a0b59f6793d3e028dab73851aa9b95614c1c0482f23a5abfb8ff5c4410499b4d"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklSymmetricCommutator.lean",
+      "executable_token_sha256": "2c14ae055d3668a91c1fdddb7587dde67904c88724b1397b1c1274ee14c5d548"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklSymmetricOperatorPreservation.lean",
+      "executable_token_sha256": "ec9c8fb4c5dbf633a9e74c0a96a57e36b2a3d06996fbcda55e7cec8b6125e31b"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklTaylor.lean",
+      "executable_token_sha256": "bd4f9660046d479cc7984ee44fd6561f7e2e5d2110d6641e0c96c19053f6d622"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklTaylorAnalytic.lean",
+      "executable_token_sha256": "5ac708760e18e419e31127df49707d9bae68f21d41e2230ed1fa29519d89c668"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklTaylorBounds.lean",
+      "executable_token_sha256": "b571e13b3feff639c7385b357317ea4110eac86dc732b4b1f5b0e04d48e17ce5"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklTaylorCovariance.lean",
+      "executable_token_sha256": "91bdc215d598cf618c775583293f8612989aad39bc965e69e922872609fcbf01"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklTaylorDerivativeContinuity.lean",
+      "executable_token_sha256": "1d1eb4338d61bac573ea0727fc5fe9f9907b580d44df5cb38a80c983879e5d35"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklTaylorDifferentialBounds.lean",
+      "executable_token_sha256": "c2bbd56d4a3c6c809e406bff99aebfd807865b93613128ef89867526cc2e87ca"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklTaylorDuality.lean",
+      "executable_token_sha256": "e7477f84e957b6e8960580888bee2e06519cb7d0e32944aeb3766175adc7a063"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklTaylorEigenfunction.lean",
+      "executable_token_sha256": "35aa1331bd41b9fddaa8c9f0fc1313aaa2f52c078c19ffa334dbd85bbd8f982a"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklTaylorGlobalEigenfunction.lean",
+      "executable_token_sha256": "f5512e1b6546a5e97e77c008e6c18a06aa520436c571b1f6a16e05debaf9dd8e"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklTaylorParameterContinuity.lean",
+      "executable_token_sha256": "b9dfb4d4b4e8dd21a25d1ac43e993fe20162f4a51f76ef804bbbaf17e26af678"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklTaylorPolynomialAction.lean",
+      "executable_token_sha256": "7e392d9969857d3aaf8c6521df789968308b7aa577c096530a775a749cf6b0fd"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklTaylorSum.lean",
+      "executable_token_sha256": "708ee992fe99933432c10e371411adde6b954784f932dae15115426655ff0d8a"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/DunklTaylorSumProperties.lean",
+      "executable_token_sha256": "7b4a6ac361d71b646316b8c4cbac74affd4960101399dac3f03ad25c2ec6b45a"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/EntireRealSliceUniqueness.lean",
+      "executable_token_sha256": "3ab4cca7b73c0782e8d0136d33eda2c3db4113c3f41e53d3a928ca7653740f98"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/ExchangeablePairLaws.lean",
+      "executable_token_sha256": "e9fdae1c7eba77368581e71153a5248009f7b881f62e1315aa5a6493941be20f"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/ExchangeablePairwiseIID.lean",
+      "executable_token_sha256": "b4b9744f8e271cb945c586429d45a5867e7ef8dab246d6df9642c7124528e9c8"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/ExponentialMomentDeterminacy.lean",
+      "executable_token_sha256": "501a31c9733bef2f18deffbd7b5ffdc34f1709c45dbca281c17ff763fabc55ae"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/ExtremalLawBorel.lean",
+      "executable_token_sha256": "baef1c41d727615676b0b613621c5888bc39df01c81042500de725bd6b25f743"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/FellerWeakLimits.lean",
+      "executable_token_sha256": "9018fa5eb15042603429f58bcee012302168da17b1cddd1f4b246c8f20cdd65b"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/FiniteBottomLaw.lean",
+      "executable_token_sha256": "1dcd2587aa862e7f7b4f7485b22051bba72c4090c7bc4ea2c1adcefcabfbf993"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/FiniteBottomSupport.lean",
+      "executable_token_sha256": "cca10636f171d0855fba9ec5b6a7f3733e2293219ee688e3eee2f4516cc6787c"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/FiniteDiagonalExchangeability.lean",
+      "executable_token_sha256": "e6f4f7ea3e4a8924f83b868b13f42ab0bd11f71727a97c6576a7371d2ae8f9d0"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/FiniteDiagonalLaw.lean",
+      "executable_token_sha256": "59e8d8fd8923baf5767858f886277e6117cf40f45aab9b810170b074e6160566"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/FiniteDiagonalMoments.lean",
+      "executable_token_sha256": "3227640b9747c9f0afdf4b191fd9680713ed62d868179209d80233f0c28e1dcd"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/FiniteJointLaplaceAnalytic.lean",
+      "executable_token_sha256": "8bd179c69c9d22e029f2635cd87c8080a42b4341e65178929b227954ec0f66c2"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/FiniteJointLaplaceBounds.lean",
+      "executable_token_sha256": "52a07bf17b14b10074943d9b17a09a4055b451021ac455d1f94fc2ef4cb9fe50"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/FiniteOrbital.lean",
+      "executable_token_sha256": "285121d11093c40d068c790da009dd62077089179b0718c7f779722fc89bc82b"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/FiniteOrbitalLaplaceContinuity.lean",
+      "executable_token_sha256": "41a200073250a5968455d4b0bce2497ca06be5bf3eae79c2cfc497639b2b40d0"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/FinitePermutationDissipation.lean",
+      "executable_token_sha256": "0e0f39c987c7361f926cd48c9254bb75780063fc76038290a32a94452a0cf825"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/FinitePrefixCompactness.lean",
+      "executable_token_sha256": "4471b0e92fe289ebf7f600f683c3be913a4f3d8403e40aafb9fd295b0b288b03"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/FiniteTail.lean",
+      "executable_token_sha256": "62b31e43867f5cc0d217d12215221e93129ffac75cc1ade85d3793d4a56a6216"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/FiniteTraceCharacteristicStability.lean",
+      "executable_token_sha256": "c8d5b3eb20a9b4f83b005a61bb959b043d6ef40701608bac5dd5e76fcba57597"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/FiniteTraceStabilityLimit.lean",
+      "executable_token_sha256": "e0f398c3d72f6e5386bcdb9292cbc9f20b009af2e7669d7ecb0a235f918e41f3"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/FirstLastPairFourier.lean",
+      "executable_token_sha256": "2af1cb8ae37a626305ea8e730d239a699143cdc9cdcb5d8ed33491a7b4bb6173"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/GammaCoefficientCoupling.lean",
+      "executable_token_sha256": "48a156af2bc3bd87d12ccb4a5606b8ee4d6cd815ccdb68bc4cf08e3a02ef86c7"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/GammaMoments.lean",
+      "executable_token_sha256": "51ee9d3d67127fff1a9cc9d8180d8bad58288d381c7e8fc87b8adc816246e87a"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/GammaRealMoments.lean",
+      "executable_token_sha256": "c0b1fa68eefeedcf50e5ccc6ccfcb6dec461978235baafe2635938e4637d9021"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/GammaSeries.lean",
+      "executable_token_sha256": "1e89fca8a75f9e37e043951a65f845360798e01d303b3837ab78a9c3213dc7d4"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/GammaSignedRowCharacteristic.lean",
+      "executable_token_sha256": "ef95bfba7e628ffc27242043bb645bb0347876dbe0b648b775a19fb6b779be85"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/GammaTransform.lean",
+      "executable_token_sha256": "913cfc71d288224fc2d6eb9f913ef79ae44f5136c25c4821c2720e8551e8d54a"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/GaussianFourthMoment.lean",
+      "executable_token_sha256": "d98aa363a052a47ed7f76c2c85c4d3d2062381a3c8602df725451999fa535730"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/GeneralizedStieltjesUniqueness.lean",
+      "executable_token_sha256": "19a1124e6dc4c507573ad32d353037efa29854acb385146b327f65f340e9c8a1"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/HomogeneousPolynomialMultilinear.lean",
+      "executable_token_sha256": "b22cd06a7dfd9f01863c2395d625d54acc5ae597b93af720ad6146f3f6270107"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/IIDMixtureIdentifiability.lean",
+      "executable_token_sha256": "d5c85c1011f463fc67ee22d434b1a61ba052de8e7a0cb3a7074667aed7b54f28"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/IndependentSeries.lean",
+      "executable_token_sha256": "bb2e7ec8c10279ee86c3330f4e8528b4026f034c3b4278535f0ad8a60ef2584b"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/IndependentSeriesL2.lean",
+      "executable_token_sha256": "37c9f78bfed706cf4d31d35ddefc4aa2aa17ca7acce91e6a8a649941cfb7c41f"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/IndependentSeriesL4.lean",
+      "executable_token_sha256": "e56d3b076b8456774839cfc6dcaa0d8c8778b79600692df9c973a77a9ba4ff20"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/InfiniteDiagonalLaw.lean",
+      "executable_token_sha256": "d002938ed232e6d55b8cca7a3947b1f930c16cac28068c6aaec68712e59e8935"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/InfinityAlgebra.lean",
+      "executable_token_sha256": "b2e431a1c2da0ef9c178b7cd4af0a75b6463bcf3fffe3a5e882038ab7418e2e1"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/InfinityCanonical.lean",
+      "executable_token_sha256": "a3a52a924361daec87da1a3dd60ed8534cd315b0feee9160eaf4169544c9c1f1"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/InfinityExistence.lean",
+      "executable_token_sha256": "fa0e427deb7a88a9e5c7db24cc4b09a3a8cbe003fc643f54c7cbb80abaa0beff"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/InfinityOV.lean",
+      "executable_token_sha256": "16840d4c07737b899d6aa06500a3358cf0e398190aced23bc8c2809ee9f763b7"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/InfinityUniqueness.lean",
+      "executable_token_sha256": "396432a63389cc6a23529e6a234b1ce2bd3a8eb9cfaae228b0158d0c6646d914"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/InitialSegmentLaw.lean",
+      "executable_token_sha256": "2df1fa713f335cf324238d381340678deb2f6a4367289931fdf616f89afd9232"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/IntegratedPowerSeries.lean",
+      "executable_token_sha256": "8df58501b164b39336a02b48c887fc31dbb2830c2b06c675ed4955d8aaac9a67"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/InterlacingSquareGap.lean",
+      "executable_token_sha256": "ddc7a28db6bdb33d73aeada402ff9d4942a935db372e5393af07b00855bc8ebf"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/JointDiagonalProjection.lean",
+      "executable_token_sha256": "dfadb205fe2c5faaf42cd3088bf3f09e546e893f99caf336449436e89d65ee0b"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/JointDiagonalVector.lean",
+      "executable_token_sha256": "f049bc5245110489f20eb337451c9979a6d16e2f8d3abd3f13b7df7614aea49b"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/LaplaceProducts.lean",
+      "executable_token_sha256": "8b7d18d3b1e86bbb4107a261676c070d03a25ec3383eb5911d72f71a0a9ba2ca"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/LastTwoDiagonalFourier.lean",
+      "executable_token_sha256": "3f3d7af4dc412845c97a788d8d2bd467aa17ba853b8dfacf639a4256063a5de0"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/LocalExponentialUniqueness.lean",
+      "executable_token_sha256": "e185403c15d8b794bad4b6e39159be1f71e02ab0e0ed2d81b3625520bef143a9"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/MultilinearDiagonalPolynomial.lean",
+      "executable_token_sha256": "a443e30be1d6cbdae3b9aeef2bf558e75102b3bff2d03d4a4ce4a494607033fb"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/NativeDunklLinkOperators.lean",
+      "executable_token_sha256": "ff3b44c0b6db9bbde06d84a5c14ba595854a8e7208c5a88a9f17babc21dcabd0"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/NaturalSeries.lean",
+      "executable_token_sha256": "a7f2816fb31771c4a28c99a9beb7eb209ae2f935e86eefffd0c96945824a2606"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/OVApproximation.lean",
+      "executable_token_sha256": "7cef1872490859281125a24e95c0964e179cb0dbb267150f049889644767c816"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/OVElementary.lean",
+      "executable_token_sha256": "85413beb37d679a44d15d5b3e95e3c937054f351fcb0a031c8f3cfe72736c3b6"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/OVExtractor.lean",
+      "executable_token_sha256": "0558642720775bd100bd41d1001f5f7745237474ea148c165dbd20838d8d9344"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/OVLimits.lean",
+      "executable_token_sha256": "f04246231e6cd258e54d5071a9de84f4cf3d7d8742ecde702aa2790acc026dbe"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/OVPowerSums.lean",
+      "executable_token_sha256": "5ce510aca48012b18fcf98cf98cbcda8769f68233c8f987a8697528fd6b66ebe"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/OVPowerSumsConverse.lean",
+      "executable_token_sha256": "99289bda8baf6af511e4c8c1874e06c688b9db08e6c6f5ac1c7d33e7816e391e"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/OVStatistics.lean",
+      "executable_token_sha256": "9443cd0a9e491d78f7b9f3b9b8303f391c07503602594a5dff71b591a02f7c5a"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/OVSubsequence.lean",
+      "executable_token_sha256": "2cf81e3cf3e41a6258d49de8c0ec47043bdf041e993bd645b5dc78fee9f254e8"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/Omega.lean",
+      "executable_token_sha256": "82298746245a63392586613adf608c12ca9ecbfe6d203b8533ea584a5e5289c2"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/OmegaChart.lean",
+      "executable_token_sha256": "db8243053873b5e9169df909d4e33da6c7fabf56c23ae6c9f71999fa4201fc08"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/OmegaCompactness.lean",
+      "executable_token_sha256": "adcbc1bf5c56c39c0afbc79a384bc40c67b3b48af45c42e3c1df73185f8a83b6"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/OrbitalBesselMixingBridge.lean",
+      "executable_token_sha256": "39817ebb74c9730b0398663b65ca70f1a068562174f668d30aeb56e7b68894f6"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/OrbitalBesselRealRepresentation.lean",
+      "executable_token_sha256": "ac5976378393d4d07e346a97ecde5a653271b5d655d9794d275f09f35e5b9ee1"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/OrbitalBesselRepresentation.lean",
+      "executable_token_sha256": "7282eb66fba9e02f8b1f75fea420c29740cac74ad7725b0999cfdce999810b63"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/OrbitalConditionalExpectation.lean",
+      "executable_token_sha256": "8689d6f3a0119911526cfdded7299e7086020dd0da2de29d12a7f925b50a1dc7"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/OrbitalFeller.lean",
+      "executable_token_sha256": "29d194a49ff382596c33f7aa40a2898e43e47b878a15e10cd6b73cfd82f2026a"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/OrbitalPolynomialMomentDuality.lean",
+      "executable_token_sha256": "147432eb330d377405d33ab37edf36ecb1031cc53747332a9adadd93b77eb55c"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/OrbitalPolynomialMomentSeries.lean",
+      "executable_token_sha256": "2ea0cd996292ba95cf4cc82d7155f37ba5e5c0b331ac3ab52d24c60d394ddcde"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/OrbitalPrefixTopology.lean",
+      "executable_token_sha256": "05193703e58793e8768c7a4c5a0d276f0867c5080107e3a752c438bfbf9149c9"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/OrbitalRowTightness.lean",
+      "executable_token_sha256": "33642a8f5330a3d6bfafd86b3d0599a9c84492378fa8b791c0745a726e096813"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/PartialSeriesExponential.lean",
+      "executable_token_sha256": "eebb2ef5c7f80d18889f350f21e0a35c217d49eaf1ddb33db6490a58e69a3adf"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/PolynomialDifferential.lean",
+      "executable_token_sha256": "87ede1a61e7e565c10618c6d11ff3ee17363a3821fe0c4d976e14506b1a33254"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/PolynomialEvaluationBounds.lean",
+      "executable_token_sha256": "8744520267a1b7df60d74ff813f992d75e20165b69aa6966e316021a93b74dfa"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/PowerSumIntertwiningInduction.lean",
+      "executable_token_sha256": "ba0efb7d1d0c9b92c73e747b658df7ad1755413da2c3734c561839b7a212d818"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/ProbabilityKernelWeakMeasurable.lean",
+      "executable_token_sha256": "b430770d627e957988780b1e799ce4906ebca7ee7a2a843965ef106e6954f9c3"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/RadialPermutationEnergyBound.lean",
+      "executable_token_sha256": "46d627b61751974e1b2d2a2528790b287e33e906f03b5ad57c637f9cfae69ac4"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/RadialPermutationUniqueness.lean",
+      "executable_token_sha256": "dad5dd754d00bffcf25ad668c0a812cc8d4a0390157c63dcf520ab513258d3ce"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/RandomRowTightness.lean",
+      "executable_token_sha256": "8e190c0a822d5f8075237728c2434db496e1a0940aaeac44e7366bad8d93840a"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/RandomWeakConvergence.lean",
+      "executable_token_sha256": "5e88d19f94046dc607b0b4800bc1b6cf0296ddf1fb8f2d615f56d24fc893ec1b"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/ReverseConditionalAE.lean",
+      "executable_token_sha256": "831fa8b81347acd8bb99eca503f779c017597c4eb8dfa94f8c68004336d743e9"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/ReverseConditionalL2.lean",
+      "executable_token_sha256": "4b61364b98fc39e5e0914eb669dc8a65a804a6330f6bbe07da4b81996521fa09"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/ReverseConditionalTail.lean",
+      "executable_token_sha256": "4a1e4e17563a46afbd0f1350ead62a02304d1911f12058ca48f12e9d83bbe546"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/RowLawSubsequence.lean",
+      "executable_token_sha256": "192341b4ae85eb0363374d53decfc6d10cc6d14a5883339f0563a86c1a9a0b26"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/RowPolynomial.lean",
+      "executable_token_sha256": "ee52ba114aba75a3b78296a2d011d9dc8e37aa9a5284b2af48bcb41f4b840ede"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/SamplingKernel.lean",
+      "executable_token_sha256": "c3c14f855954897958cfe3d6e9d6f770ecbe7e193ca6ce27e8ee1acd0e64d19b"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/SwapDividedDifference.lean",
+      "executable_token_sha256": "ac28159e3161292c2eef2d4fb47b6882adaaf738d660b2759f4ae70b2e26e07f"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/SwapSegmentLinear.lean",
+      "executable_token_sha256": "927d5cb1d4c87934baccccf52ea82a37172bc1ab6cd99251cdba92d1ae71de2c"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/SwapSegmentMultilinear.lean",
+      "executable_token_sha256": "6a80a78271bbb878a5056797486c335a7851ace7e8b76505988405aa36d44a17"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/SymmetricAnalyticGermUniqueness.lean",
+      "executable_token_sha256": "53c3ee6469337ca3f532abcfda03c709834667a67594f6989fcc499f3aac6702"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/SymmetricDunklComplexCharacterization.lean",
+      "executable_token_sha256": "69a96df82d2411758f6928b0bbb9cef95090067aded007ebbdaed28664b2d3e3"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/SymmetricDunklComplexSpectralKernel.lean",
+      "executable_token_sha256": "7bdaaf37b276c735acc61228bbe09fda811db6584b7a1f82606419357c1f82d7"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/SymmetricDunklTaylorIntegral.lean",
+      "executable_token_sha256": "92bb478209761008328bf6ec946f3839789c54b75f1ba3a56922b6bdebabbdca"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/SymmetricDunklTaylorPolynomial.lean",
+      "executable_token_sha256": "0389951128ecd35cfc98fb506a1aa3b57764e58c758223ff3ada123df3e63e72"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/SymmetricDunklTaylorSum.lean",
+      "executable_token_sha256": "d111d54205a015f39fee27d2bcdde9d5f190af43e03f45fa547b6c4c58bb774c"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/SymmetricDunklTransform.lean",
+      "executable_token_sha256": "9e8de42a578e69cf6f006ebcd4009cf3e585479f65524e69189e24d602d57f53"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/SymmetricMomentDeterminacy.lean",
+      "executable_token_sha256": "378775ab949ea8e5c55bdeedc19f230cc0a88ca614cbd275abc73e180ce8d68f"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/SymmetricOperatorIntertwining.lean",
+      "executable_token_sha256": "af994386fca17b6a43936e372492875b12576d9f3b54f794d545f1f0116fa76e"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/SymmetricPowerSumGeneration.lean",
+      "executable_token_sha256": "df763411eaf3138b599b91e19cd1c8853eb05d1ea83ff1cbb2d1d32307210372"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/SymmetricPowerSumStability.lean",
+      "executable_token_sha256": "a98468ce9e78ae62f304ddd7f721bce1dab4bd906f05677dd56d7f6a0db3d719"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/SymmetrizedRowMeasure.lean",
+      "executable_token_sha256": "a07b8bcacdb97ea60f4d0ee28e86707715602c4875dc41c91cd601fbecfd8adf"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/TraceLawSubsequences.lean",
+      "executable_token_sha256": "87ac312fc31423fa1f31d16ae01d35b1feec81c55fe71d463c23f10e1c592eb5"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/TraceMoments.lean",
+      "executable_token_sha256": "9e9a337af1bcfffdc56e428400c1614dae4dec1e3293d70b25c42f2ef90c6829"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/TraceParameterRecovery.lean",
+      "executable_token_sha256": "23d2fc80513b45e4d050f4e06d367b3c98c56435254567c79242852fd60a8ed6"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/WeakLawTightness.lean",
+      "executable_token_sha256": "8bb2e161d485b69340d93e31cff0bd73f0bfc0d96dde851333bf81c5e556d026"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/WeightedRootContinuity.lean",
+      "executable_token_sha256": "03990703491aab964e55649ddbcebcb9495e7b9deedadeea54829bd0e22b21ad"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/WeightedRootNormalizedGap.lean",
+      "executable_token_sha256": "8c69cd3c784729295ccae7c2cfb2c3416828bedc6ee081c4ad90ec2ae909e126"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/WeightedRootSquareTrace.lean",
+      "executable_token_sha256": "c190392e7449ee1fd69c29e4ff68ffd89049a628415a2d4572a97c0a5cc617f4"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/WeightedRoots.lean",
+      "executable_token_sha256": "5b34b8c6586ffebc167fec332ac4fdb4349ebe346d86c4e650815b423e91376f"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/WeightedTrace.lean",
+      "executable_token_sha256": "7b6b1288389463a4109586eef60f86dbcc62cbe3cce1b8bae0bcccb327438900"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/WeightedTraceExponential.lean",
+      "executable_token_sha256": "e5f1ce8ef62a9cfa8a0f663a06a3c712bbf3c31d61d22c9cd4dcc9790e210732"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/WeightedTraceLimit.lean",
+      "executable_token_sha256": "4791cfe2507b14b7027e43e04bb4e3e8ea2c5fa253f76db36ade229aa5407cd0"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/WeightedTraceNecessity.lean",
+      "executable_token_sha256": "062ad7f48dde3ca421442e4d83ee414e6f421b9004e4e01bad3f8a5b3b1b73c0"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/WeightedTraceRatio.lean",
+      "executable_token_sha256": "8cfada102aa4917e8250c9e11ebddbc83ccc4cad613b92fc7e07876b53b70baf"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/WeightedTraceTightness.lean",
+      "executable_token_sha256": "54c44d907769c658c8f4c1b94ed39c74ff2149b556d95e819b07b13157770c9f"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBeta/Foundations/ZeroLastPolynomialEvaluation.lean",
+      "executable_token_sha256": "e47832aab71fda2a1526f7a3da9c1dc2f3581e9a8315ed6f30ecdb0f04972c89"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBetaRandomEntire/BoundaryTheorems.lean",
+      "executable_token_sha256": "3513e4f70cf4a6e12379ef233fcc35a69c18e31b6fc085bcd623cc75a7b827b9"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBetaRandomEntire/CoherenceAdapter.lean",
+      "executable_token_sha256": "a156ad02569b6295c27111162409c3ad908b1337c99863a4baa760ea3187f892"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBetaRandomEntire/NativeDiagonalLaw.lean",
+      "executable_token_sha256": "0eeb9a27867585e1979ccf309e96f1eebff993731cbfd01e42cb803973898d42"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBetaRandomEntire/NativeRowExtension.lean",
+      "executable_token_sha256": "00803a2f2921b6152728cfa134a8ad6af21617e371248ddb5b9bcfb4e52c0943"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBetaRandomEntire/PureDiagonalExport.lean",
+      "executable_token_sha256": "d0c6750ca5471342815f2b20a924078bf63dfecef0c906b550d01bbd3739e6d1"
+    },
+    {
+      "path": "vendor/OrbitalBeta/OrbitalBetaRandomEntire/StateAdapter.lean",
+      "executable_token_sha256": "378d549e3cd42915cc88115f4f5be048839b6673e38b248ed27868a8b28bb369"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Definitions.lean",
+      "executable_token_sha256": "d63d0c9a71e92317fb199810fea63b7b961531e8273559576fe95ab253654cc1"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Frozen/B1.lean",
+      "executable_token_sha256": "2cce837fdb3dd8877da03b9f2fe4165a4abbcc2e3a8ac132c29004f20918fd50"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Frozen/B2.lean",
+      "executable_token_sha256": "9c52e9233556b736c0965c7a355332ceaddc4e48ed79c02dc1d6d85c28093343"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Frozen/B3.lean",
+      "executable_token_sha256": "1bf8d2a10687e664733f5985efe10790bb9d0e378e427d4d456a5cc7ae65864e"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Frozen/DensityExpr.lean",
+      "executable_token_sha256": "a621a3c9d21559f79396d1a745f9427aa9f0778e6b04c260ae050aaac784a1a3"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Frozen/InterlacingRegion.lean",
+      "executable_token_sha256": "6c6206809a104d5c7a9e9f5e494eff51f734818b5fa2b57b06ae2e7c2b9f8784"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Frozen/JackDifferential.lean",
+      "executable_token_sha256": "ae037ceeca419dd5c1fe6d0a464f266f5879ddc0ec974333818408497edc689c"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Frozen/JacobiDecomposition.lean",
+      "executable_token_sha256": "c900a290884d061771e418a4ce08b5cbcc579c25c04eedfdca9639b8eafa823d"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Frozen/JacobiGenerator.lean",
+      "executable_token_sha256": "d2fbf17210fd357114017fe853fb907893cc548847eb1164f2193b0a9d900e39"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Frozen/LaguerreDecomposition.lean",
+      "executable_token_sha256": "bf651bb196e10b2995df66fcf2d1bc46da6a12af1cc7c393c0cbc9f0aa383a11"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Frozen/LaguerreGenerator.lean",
+      "executable_token_sha256": "8b232c43604e2c783f337f59b359869e26c9011e76fbaf3dce3c0fb70d72ddb7"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Frozen/LinkExpr.lean",
+      "executable_token_sha256": "3e74b4eba54934244f6fd6934a3da599e8ebba268655df492d6101ea13110eaf"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Frozen/MeasureExpr.lean",
+      "executable_token_sha256": "806b757209983e0b79340d509af6a1df36607c634d6a793bc9d923297ffb3476"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Frozen/Partial.lean",
+      "executable_token_sha256": "b77cf450f5d3b934a0367335ca7991fb15753c449316ad1a237356d29400d1e0"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Frozen/PolynomialImage.lean",
+      "executable_token_sha256": "cfcccb888d2c1e58421205b918284fa06a1cb0b06f42a41bb7344737368207df"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Frozen/Probability.lean",
+      "executable_token_sha256": "97bfa3d8552f6684ed50741fc8b510c0292aa9fc3a7fd5ea9ab7d4752e5f58a6"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Imports.lean",
+      "executable_token_sha256": "201dc0464414ba97f92a0c9ff8a45d2c07303f3b686b2072077d6c8389f06a10"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/BivariateCoefficientExtraction.lean",
+      "executable_token_sha256": "575e3b4fcd32322e24414224b76bae4c89f8014ce1bec71bc23fad81da64b960"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/ChamberCalculus.lean",
+      "executable_token_sha256": "4280aaa997b62430cfd6bd85f0ed57795bdeec5250d9bb8d3e73423d699635d6"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/CharacteristicBezout.lean",
+      "executable_token_sha256": "2cb96388873dcf2fea2e8b3a39eb13af799960375a904c4382fa629f77b28405"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/CharacteristicBezoutBilinear.lean",
+      "executable_token_sha256": "eae4a03deec8167fd466660bc6b886a03321fb9f9080b61e8253ca51ac269e44"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/CharacteristicCoefficientCalculus.lean",
+      "executable_token_sha256": "536b26c1f7cd05207f0395fa9fe724ff3db0c78965bb45da985f5747c2a943b3"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/CharacteristicCovarianceCoefficients.lean",
+      "executable_token_sha256": "ef2d2cb080216e9453ff15bf7de02c001223a6fa55381be230b39b7b761ad353"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/CharacteristicDriftCoefficients.lean",
+      "executable_token_sha256": "cd0b2a39dae56cead92263d04ec00c5464632960d0cf99131c17b6de9ad7f9e8"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/CharacteristicInteraction.lean",
+      "executable_token_sha256": "739d4b145def2fce503f83fda399290a9195f97c1fc8b740a760611e0ab9a85c"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/CharacteristicPairSums.lean",
+      "executable_token_sha256": "3f65ad96db864ae0a8bdd1e8e2911f2fa3c33258787421e9ca8a17b8d0980943"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/CharacteristicShiftedDrift.lean",
+      "executable_token_sha256": "39e8cc2515c829ac0a8964ed57eaff6df47ecbd924d0849fe05e80922d460c44"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/CharacteristicSourceDrift.lean",
+      "executable_token_sha256": "c9e4de4e672bc0cc303c761618bbebfba97e5084acdf8b71ff25376e3d1c19cd"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/CoefficientExpectationCalculus.lean",
+      "executable_token_sha256": "de86a77ba33b3a22ad03ba726f69abae655502c9862848932296169e82d1eae5"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/CoefficientOperatorIntegral.lean",
+      "executable_token_sha256": "f7c87167f944cea009dbc1e5469e4e360f2d2dd226f505f95ec557be202a4e37"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/CoefficientSecondOrder.lean",
+      "executable_token_sha256": "c29d08d447b402004254ebcca3a674348307dd0751754963f9d74d7c596406c6"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/CoefficientSourceOperator.lean",
+      "executable_token_sha256": "981b0b865f8cf000691b17c64da0510a8de9aa80eff8357f4ef0a1a392767cb6"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/CollisionCancellation.lean",
+      "executable_token_sha256": "82e7db67854cde27817e7b384b965071feb9575c97aca84fe903a92d2b67a3be"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/ComponentIntegrability.lean",
+      "executable_token_sha256": "3e82fcfb8d0c11479919508b60599761e3777d51b4f007404dee4d8e9d233e57"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/DirichletIntegral.lean",
+      "executable_token_sha256": "4558cefe93dfe8174e2ce888901b3c6b9428c99020822dbdcdc8b4abba8121e3"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/DirichletMomentRecurrence.lean",
+      "executable_token_sha256": "43d6f5e288204955a420cea40c3311874718eab853cf4ce8a1c88c8cbd4738a7"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/DirichletMoments.lean",
+      "executable_token_sha256": "fa4ee1e0e440cbd7dbb6ef8f29a44fc86443dd31498b612afd8c5536ede65e57"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/DirichletSecondOrder.lean",
+      "executable_token_sha256": "28a20d48c504f495eb62b4bb60a092a8a3252d7de1f4a02cb6a8da12e4d918fb"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/DirichletStein.lean",
+      "executable_token_sha256": "822d522a6e83c27f033527ade172f1fcb70da69542c710e8a6ef1e058c4cede0"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/ElementaryCovariance.lean",
+      "executable_token_sha256": "15a18c909a0f716f69069c6f4e342dbf826f3bf28470cf8ef2ce494e4324cf9d"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/ElementaryDrift.lean",
+      "executable_token_sha256": "8191f494837a66bbfbcac52c057bd8967f607e913018f36251d126495c5bb17f"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/EulerIntertwining.lean",
+      "executable_token_sha256": "483b1036c3e51eb0fcff2e09ef07adadc2a01759b6e48ff37e31f710011c34a9"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/FinitePairCorrection.lean",
+      "executable_token_sha256": "38ce8bf3c73292d267bc3d9dc3c5f5baa846f5e7398ef6c111577e494507ff38"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/FinitePairSums.lean",
+      "executable_token_sha256": "714014bd9540a61ffbd64591b46b40b909c73b523bfce15ea4ce19ff4f7f67c6"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/FirstOrderChainRule.lean",
+      "executable_token_sha256": "4a1f23b4605a2f5a8f88d4a081dcb3205a2df6a220163434b9961938cc4e1157"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/GeneralSecondOrderIntertwining.lean",
+      "executable_token_sha256": "56813e45be3ce1880f2fdbe6c361cb80b190feabcaca015f0c5814ae2f6a0517"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/GeneratorChainRule.lean",
+      "executable_token_sha256": "7bbe98efa950420f8e3accc912d283bf03d81ebb97026d0739ef1532ea38b675"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/GeneratorIntegrability.lean",
+      "executable_token_sha256": "925d7a4ba140d058034ab5ca37f91681e64235f3c99803f2b88d8a03889dd803"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/GeneratorPolynomials.lean",
+      "executable_token_sha256": "5240e67d911fe7e986bfdc66a13cf7debe7fd09683ca89db9275d53ecebd3cac"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/GeneratorResiduals.lean",
+      "executable_token_sha256": "6497f1b4e169789bce3edfbd89ab479e2f2b6aa420a746188d4fcadca49e34d3"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/InteractionPairs.lean",
+      "executable_token_sha256": "79d3aeda61721728a6f3f106302a5414e679c4b3cdc7f7cbb1bf3a3da8d31201"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/JacobiDecomposition.lean",
+      "executable_token_sha256": "339cd62b343e0966742f2ecdc5645c3f7c080bc5a2f362bab652b31070161f5b"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/KernelBasics.lean",
+      "executable_token_sha256": "bdbe463ba8209d9f515fef947486304474d0bdc525926c5450911e3457ed1178"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/LaguerreDecomposition.lean",
+      "executable_token_sha256": "2093d19dca52c2d1f89060fb9c750cb886675dfe540942e4f1d873fa4349f2f1"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/LiftedPolynomialIntegral.lean",
+      "executable_token_sha256": "c2b42dd68347e4c5e5be29d004f5fb2994550f16769bf3622e4e5c4edd14fa61"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/NodalDeterminant.lean",
+      "executable_token_sha256": "6a1a5fbd785c3934a68841c57f2b3764761b0a0d51789a6ae4996d00008f05ef"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/PolynomialCalculus.lean",
+      "executable_token_sha256": "2c92ab46be52835a2bb23a9212fbdbdf38f91a0b731c5ad67e108a9435e103a9"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/PolynomialChainRule.lean",
+      "executable_token_sha256": "8da55f47dae4f4e27dd8fbe4310817ff74e8090f6904c2664eb326007ed5c5aa"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/PolynomialCoefficientDerivation.lean",
+      "executable_token_sha256": "5ae10d94fc4d0460ad723d9411dd0cf8da2381e9ff03e080cee0d4b457d515b8"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/PolynomialCoefficientEvaluation.lean",
+      "executable_token_sha256": "5cdd9d92168ce8c65dba4fd700d4cbd9053b4c607c867b7307ebe38ffd8a4cd1"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/PolynomialConstruction.lean",
+      "executable_token_sha256": "4153a06ccde2ef961efdd2162622f011edffa769fb3a10b5d911100de5cf9210"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/PolynomialDiagonalValue.lean",
+      "executable_token_sha256": "5e8243687fdf2eaffb6237ac0989d3bb7b46baf70302f75039e64c0c93d5e42d"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/PolynomialExpectation.lean",
+      "executable_token_sha256": "4732a8ea3445753d90957331827f76d8adae9fc1746184bc43d5ed473095b1b6"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/PolynomialImage.lean",
+      "executable_token_sha256": "5fbb06d473408c760d5081a4ac313d8ea5550542cc5c95ac467a9e9131e4487e"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/PolynomialOperatorScaling.lean",
+      "executable_token_sha256": "8a411e21221eec3d2b1a264d2e71c02b996f002980bc266f4de9e1206d642362"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/PolynomialOperatorSums.lean",
+      "executable_token_sha256": "0d3adbd00c78d0320e421ef9c387d8c1df2078a734d135c7c5f03a4004b9d553"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/PolynomialPairCorrection.lean",
+      "executable_token_sha256": "06b7cae4dccaa971fdf367f03e163632ed44ebea4571d006e7613b2a68fe7f84"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/PolynomialSymmetry.lean",
+      "executable_token_sha256": "533459ec8ba30a0383cf83fdf81054fe8c3d82406fc7d34337b706af6c1ac87d"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/Probability.lean",
+      "executable_token_sha256": "8f49ab42ba23d5a46463761d9b32e602fbf2fb7e78a2abe16423e3e8a6f6bdd8"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/ResidueChangeOfVariables.lean",
+      "executable_token_sha256": "f2f053591ea5ff90c1567f6b1d2310e1c5d7bb850ac26f94af763a6d68c68eda"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/ResidueCharacteristicCovariance.lean",
+      "executable_token_sha256": "752d759ab0c29cc44cf30a9cf52c30f7f3a66364d9478bc46d8c408824dcae9d"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/ResidueCharacteristicDrift.lean",
+      "executable_token_sha256": "3ef84f3dbb1ec8aceae37a219720fd24d7070a8d62930fb4acfcf95faa221da2"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/ResidueChart.lean",
+      "executable_token_sha256": "010003d86b139dba484c7c53f34d58a9c29adb20ab8f00b0d520197204e3711a"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/ResidueCoordinates.lean",
+      "executable_token_sha256": "ae40415c658859649a529e58df80d5be66579afc257c8cbb3c2058deaade599a"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/ResidueDensity.lean",
+      "executable_token_sha256": "f2379025f346537a3e23afeb0a373ccd34ef5cc9527a221a10fe431db6c1d71a"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/ResidueDerivatives.lean",
+      "executable_token_sha256": "20db0e6ce7d7ee48e3205bada74c0c337a4d8eff37f0f54d00b40e72abf09148"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/ResidueDeterminant.lean",
+      "executable_token_sha256": "ba6a3e01ddb7161cba62a2603a4409b5ea59dcfb1a17523eb7e247707979b0cc"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/ResidueElementary.lean",
+      "executable_token_sha256": "4b6abfa12f81e30899b55ac0e0fbe7b7da8fe8f44649ae0e97cf59053e4ce7a4"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/ResidueJacobian.lean",
+      "executable_token_sha256": "3f5f33d2bf266cb0b5c65cd1d3b9d868c5b402050ea6f53aef87d4631a43deaf"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/ResidueLaw.lean",
+      "executable_token_sha256": "91ddac5cb4cbad1233c88b2ce13d865931312efce570084c699b9095df0f2292"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/ResiduePolynomial.lean",
+      "executable_token_sha256": "9d4d7d76326bcffe629f84dd55ec7761166be20d4da23638d5bf87cec9979c28"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/ResidueSecondOrder.lean",
+      "executable_token_sha256": "2d7ee7d27a012c6e2c4ce65c003dfe00564922f17711ed538b6b31f878e9fabb"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/RootPolynomialLift.lean",
+      "executable_token_sha256": "591907fde08d99179f48a8a8f5880391b96b1d7d53968bbec71a1e90097dcddc"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/RootPolynomialPairCorrection.lean",
+      "executable_token_sha256": "f7a8b65a7015c2f7a7530c7ca8b70e083ba01b3085f1d032a485e45a1111af6e"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/RootPolynomialSubstitution.lean",
+      "executable_token_sha256": "14ac858c8eccd4847302f1f7d94d50e15ec11bae08d6544bc599c3b48c60c95c"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/SimplexBetaIntegral.lean",
+      "executable_token_sha256": "6bd142a8bd9842863635081e1e6e879546fc060416ae8aeaf79ee30f29cfd5d1"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/SimplexIntegral.lean",
+      "executable_token_sha256": "f35f4b75766cf5b2f4dd0c97723e7920658f338b0bbc2dbcdee7971f0379b034"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/StateCharacteristicCalculus.lean",
+      "executable_token_sha256": "bbd2b505ce16b4d75e18f57fe3ae9d0905324169b3761530550aff555a259281"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/SymmetricCoordinates.lean",
+      "executable_token_sha256": "3cde921b74ea11fca2a1dc91bafc1064302532bff29bb63fefc51ee5802b170f"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/SymmetricGenerators.lean",
+      "executable_token_sha256": "9ccb4e08eaf8d7ba3477d4a12900518b0bc26bd06a046a3e1cb2e20592b727fb"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/TranslationCalculus.lean",
+      "executable_token_sha256": "8848500d2523bf108f130dcbea3a46eeb5d82f1d46238bbf438af41bb80778e2"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/TranslationIntertwining.lean",
+      "executable_token_sha256": "2831b0501132c217517d8ee20bafb93b7ae1735753642cd471be775cb4bee1c0"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/TwoOneKernelPolynomial.lean",
+      "executable_token_sha256": "7680902095f39b2a37ef5ab55509d2b2034f1a7848b2304a35c8ed26b030cd55"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/TwoOnePairCorrection.lean",
+      "executable_token_sha256": "5a4b2ae7379233f47d9bc8f5e663bf1715c09089d9d740c61648ca099092339b"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/TwoOnePolynomialCalculus.lean",
+      "executable_token_sha256": "e82bf729d963235d84af323309c8d7405e1c7aa1c04ec2f967b64f5d192be5cc"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/VandermondeProducts.lean",
+      "executable_token_sha256": "9ab8fe32afc59c9f9c2ff0056e4047ec6cf1406ba26531d092788440f5532b09"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/WeightPairChainRule.lean",
+      "executable_token_sha256": "fe2750718638306607a95be58264d0c972b6b5445d26b4ce9b0346bfa80ee114"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/WeightedCharacteristic.lean",
+      "executable_token_sha256": "4c251f3efb185a9fc29770a525210dcbc4fb9abcd185394987f7e554e371c72f"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/WeightedCharacteristicCoefficientCalculus.lean",
+      "executable_token_sha256": "e917d7a5625c72ceb3ac253a4744c6326ffda47d4b91af036e550f897f2d5680"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/WeightedCharacteristicCovariance.lean",
+      "executable_token_sha256": "ce9ce31d22031716ecb680ee26df2a9cf6913cf43faeed2dc8811a63d56503b3"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/WeightedCharacteristicDrift.lean",
+      "executable_token_sha256": "35cbd32af4d2c02aa3298fd22b0e12ca550f4fa6d08b81f11c1d08904c3125c6"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/WeightedCharacteristicPairs.lean",
+      "executable_token_sha256": "b9c7b05293d937e250a45cb11f1d8415b4b52bd937c5242516a2e7c08b7bf0ef"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerreGeneral/Internal/WeightedElementaryPairCalculus.lean",
+      "executable_token_sha256": "32840c47ac1c1530891591e189c87850ff49820bf1293a8899971d0a47a0c062"
+    },
+    {
+      "path": "vendor/LaguerreIntertwinings/LaguerrePilot/Imports.lean",
+      "executable_token_sha256": "54d66a7997a3b912d9f2e3f094e7889b0964199d90b77dfb10bad7b4eb027d0d"
+    },
+    {
+      "path": "vendor/MatrixBougerol/MatrixBougerol/ChamberReversal.lean",
+      "executable_token_sha256": "2f631f5e2a07fe4a1f4d96c289749a77dac6f1012f2169127b6aaa63a26fd533"
+    }
+  ]
+}

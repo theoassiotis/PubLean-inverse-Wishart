@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "statements": [
+    {
+      "suite": "analysis",
+      "declaration": "InverseWishartComparator.finiteCorrelation",
+      "signature": "theorem finiteCorrelation :\n  ∀ (ν : ℝ), -1 < ν → ∀ (N : ℕ), 0 < N →\n    ∀ (r : ℕ) (φ : (Fin (r + 1) → Positive) → ℝ),\n      Continuous φ → HasCompactSupport φ →\n      Integrable (finiteFactorialTest φ) (scaledFiniteEigenvalueLaw ν N) ∧\n      Integrable (correlationTest (scaledInverseLaguerreKernel ν N) φ)\n        (Measure.pi fun _ : Fin (r + 1) => positiveLebesgue) ∧\n      (∫ x, finiteFactorialTest φ x ∂scaledFiniteEigenvalueLaw ν N) =\n        ∫ x, correlationTest (scaledInverseLaguerreKernel ν N) φ x\n          ∂(Measure.pi fun _ : Fin (r + 1) => positiveLebesgue)",
+      "signature_token_sha256": "15015de2a784ab601450d67feed7c5a5070996dc6aacf52d9d5d4d75dd870a01",
+      "proof_status": "proved in existing formalisation",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "suite": "analysis",
+      "declaration": "InverseWishartComparator.besselIntegral",
+      "signature": "theorem besselIntegral :\n  ∀ ν : ℝ, -1 < ν → ∀ x y : Positive,\n    IntervalIntegrable (fun t : ℝ =>\n      besselJ ν (Real.sqrt (t * x.val)) * besselJ ν (Real.sqrt (t * y.val))) volume 0 1 ∧\n    besselKernel ν x y =\n      (1 / 4 : ℝ) * ∫ t in (0 : ℝ)..1,\n        besselJ ν (Real.sqrt (t * x.val)) * besselJ ν (Real.sqrt (t * y.val))",
+      "signature_token_sha256": "4b2e7edb26c18d7b417b3275b58185396ad6ecd4796dd68c2bb11419fd042598",
+      "proof_status": "proved in existing formalisation",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "suite": "analysis",
+      "declaration": "InverseWishartComparator.laguerreHardEdge",
+      "signature": "theorem laguerreHardEdge :\n  ∀ ν : ℝ, -1 < ν → ∀ C : Set (Positive × Positive), IsCompact C →\n    TendstoUniformlyOn (fun N (p : Positive × Positive) => hardEdgeLaguerreKernel ν N p.1 p.2)\n      (fun p => besselKernel ν p.1 p.2) atTop C",
+      "signature_token_sha256": "9d46058c5a447cfa42d7d116e7c605766d2c915f2b8804d8de2ae7231398333c",
+      "proof_status": "proved in existing formalisation",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "suite": "analysis",
+      "declaration": "InverseWishartComparator.inverseLaguerreHardEdge",
+      "signature": "theorem inverseLaguerreHardEdge :\n  ∀ ν : ℝ, -1 < ν → ∀ C : Set (Positive × Positive), IsCompact C →\n    TendstoUniformlyOn (fun N (p : Positive × Positive) => scaledInverseLaguerreKernel ν N p.1 p.2)\n      (fun p => inverseBesselKernel ν p.1 p.2) atTop C",
+      "signature_token_sha256": "b94c72ffbabf880902235eb43aedb4a60e0b716ed23236a4fc30dfb89a2e9ebe",
+      "proof_status": "proved in existing formalisation",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "suite": "analysis",
+      "declaration": "InverseWishartComparator.besselDiagonalMass",
+      "signature": "theorem besselDiagonalMass :\n  ∀ ν : ℝ, -1 < ν →\n    Tendsto (fun R : ℝ =>\n      ∫ x in {x : Positive | 1 ≤ x.val ∧ x.val ≤ R}, besselKernel ν x x ∂positiveLebesgue)\n        atTop atTop",
+      "signature_token_sha256": "b558f39621427a92d40282bb3fa043e58fc46a9c7aa31a1639755511fd16bec3",
+      "proof_status": "proved in existing formalisation",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "suite": "analysis",
+      "declaration": "InverseWishartComparator.smallParticles",
+      "signature": "theorem smallParticles :\n  ∀ (ν : ℝ), -1 < ν → ∀ (ε : ℝ), 0 < ε →\n    ∃ d : ℝ, 0 < d ∧ ∀ N : ℕ, 0 < N →\n      IntegrableOn (fun x : Positive => x.val * scaledInverseLaguerreKernel ν N x x)\n        {x : Positive | x.val < d} positiveLebesgue ∧\n      (∫ x in {x : Positive | x.val < d}, x.val * scaledInverseLaguerreKernel ν N x x\n        ∂positiveLebesgue) < ε",
+      "signature_token_sha256": "f607e80a5c8c148e0857a94c47504bfe1cda03509bc5f66146ffcd154d556515",
+      "proof_status": "proved in existing formalisation",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "suite": "analysis",
+      "declaration": "InverseWishartComparator.wavefunctionBounds",
+      "signature": "theorem wavefunctionBounds :\n  ∀ (ν : ℝ), -1 < ν →\n    (∀ (w : ℝ), 1 ≤ w → ∃ A : ℝ, 0 < A ∧\n      ∀ (n : ℕ), 0 < n → ∀ (x : ℝ), (n : ℝ)⁻¹ ≤ x → x ≤ w →\n        laguerreWavefunctionSq ν n x ≤ A * x ^ (-(1 / 2 : ℝ)) * (n : ℝ) ^ (-(1 / 2 : ℝ))) ∧\n    (∃ B : ℝ, 0 < B ∧ ∀ (n : ℕ), 0 < n → ∀ (x : ℝ), 0 < x → x ≤ (n : ℝ)⁻¹ →\n      laguerreWavefunctionSq ν n x ≤ B * x ^ ν * (n : ℝ) ^ ν)",
+      "signature_token_sha256": "ef025a1c88e7e595074d826382dcb2943f0d6f14f2a525319ff81ea8e0ff85dd",
+      "proof_status": "proved in existing formalisation",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "suite": "analysis",
+      "declaration": "InverseWishartComparator.laguerreTail",
+      "signature": "theorem laguerreTail (ν : ℝ) (hν : -1 < ν) (ε : ℝ) (hε : 0 < ε) :\n    ∃ R : ℝ, 0 < R ∧ ∀ N : ℕ, 0 < N →\n      IntegrableOn (fun t : Positive => (1 / (N : ℝ)) * (laguerreKernel ν N t t / t.val))\n        {t | R / (N : ℝ) < t.val} positiveLebesgue ∧\n      (∫ t in {t : Positive | R / (N : ℝ) < t.val},\n        (1 / (N : ℝ)) * (laguerreKernel ν N t t / t.val) ∂positiveLebesgue) < ε",
+      "signature_token_sha256": "ea42f097f61fcd307c37676fe28b6a596e36c1f87a34af69877900043cb24720",
+      "proof_status": "proved in existing formalisation",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "suite": "analysis",
+      "declaration": "InverseWishartComparator.truncatedTrace",
+      "signature": "theorem truncatedTrace (ν : ℝ) (hν : -1 < ν)\n    (T : ℝ) (hT : 0 < T) :\n    ∃ C : ℝ, ∀ N : ℕ, 0 < N →\n      IntegrableOn (fun x : Positive => x.val * scaledInverseLaguerreKernel ν N x x)\n        {x | x.val < T} positiveLebesgue ∧\n      (∫ x in {x : Positive | x.val < T}, x.val * scaledInverseLaguerreKernel ν N x x\n        ∂positiveLebesgue) ≤ C",
+      "signature_token_sha256": "232940bcaf4544ef90c4eb4aca215cdbdc8cf58ff82ab42cf78c0c0d980f84ff",
+      "proof_status": "proved in existing formalisation",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "suite": "analysis",
+      "declaration": "InverseWishartComparator.correlationDensityLimit",
+      "signature": "theorem correlationDensityLimit :\n  ∀ (ν : ℝ), -1 < ν → ∀ (r : ℕ) (x : Fin r → Positive),\n    Tendsto (fun N => Matrix.det (Matrix.of fun i j : Fin r =>\n      scaledInverseLaguerreKernel ν N (x i) (x j))) atTop\n      (𝓝 (Matrix.det (Matrix.of fun i j : Fin r => inverseBesselKernel ν (x i) (x j))))",
+      "signature_token_sha256": "375d493322149572dc312fd847ef941db2ff0ae51b75b76402ea4c3965ed51d3",
+      "proof_status": "proved in existing formalisation",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "suite": "matrix",
+      "declaration": "InverseWishartComparator.theorem1_6",
+      "signature": "theorem theorem1_6 :\n  ∀ ν : ℝ, -1 < ν →\n    ∃ M : ProbabilityMeasure InfiniteHermitian, IsInverseWishart ν M ∧\n      ∃ κ : Kernel Omega InfiniteHermitian, IsOVFamily κ ∧\n        ∃ m : ProbabilityMeasure Omega, IsSpectralMixing κ M m ∧\n          (∀ m', IsSpectralMixing κ M m' → m' = m) ∧\n          (m : Measure Omega) omegaPlusZero = 1 ∧\n          HasDeterminantalPositiveSpectrum m (inverseBesselKernel ν)",
+      "signature_token_sha256": "db229c612092a7dddefcf1cb1020daa01aaee855020280b6628e54f3b08c7087",
+      "proof_status": "proved in existing formalisation",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "suite": "matrix",
+      "declaration": "InverseWishartComparator.classification",
+      "signature": "theorem classification :\n  (∃! κ : Kernel Omega InfiniteHermitian, IsOVFamily κ) ∧\n  ∀ κ : Kernel Omega InfiniteHermitian, IsOVFamily κ →\n    ∀ μ : Measure InfiniteHermitian, IsProbabilityMeasure μ → UnitarilyInvariant μ → Ergodic μ →\n      ∃! ω : Omega, κ ω = μ",
+      "signature_token_sha256": "987fd5cd7131cdfe9234eb7b4e1dbd91723088ebb0209c0e009606368df15272",
+      "proof_status": "proved in existing formalisation",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "suite": "matrix",
+      "declaration": "InverseWishartComparator.matrixCornerConsistency",
+      "signature": "theorem matrixCornerConsistency :\n  ∀ ν : ℝ, -1 < ν → ∀ N : ℕ, 0 < N →\n    (finiteInverseWishart ν (N + 1)).map (restrictCorner (Nat.le_succ N)) =\n      finiteInverseWishart ν N",
+      "signature_token_sha256": "1d1b59d6759fa20f11cac0728349ec2c4849f7dd8e1dc21ad20673962862cba7",
+      "proof_status": "proved in existing formalisation",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "suite": "matrix",
+      "declaration": "InverseWishartComparator.inverseWishartExistence",
+      "signature": "theorem inverseWishartExistence :\n  ∀ ν : ℝ, -1 < ν → ∃! M : ProbabilityMeasure InfiniteHermitian, IsInverseWishart ν M",
+      "signature_token_sha256": "119b589ea925b67ffde7c5468986de23f5be53b69ea47dafe18f61f1a3e19338",
+      "proof_status": "proved in existing formalisation",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "suite": "matrix",
+      "declaration": "InverseWishartComparator.finiteSpectrum",
+      "signature": "theorem finiteSpectrum :\n  ∀ ν : ℝ, -1 < ν → ∀ N : ℕ, 0 < N →\n    (finiteInverseWishart ν N).map (fun A i => eigenvalues A i) =\n      inverseLaguerreEigenvalueLaw ν N",
+      "signature_token_sha256": "f609f01b48899c6a533901ac9e6dcebdd4cd87843d3e46597d64e7b6377def0a",
+      "proof_status": "proved in existing formalisation",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "suite": "matrix",
+      "declaration": "InverseWishartComparator.ergodicApproximation",
+      "signature": "theorem ergodicApproximation :\n  ∀ (κ : Kernel Omega InfiniteHermitian), IsOVFamily κ →\n    ∀ M : ProbabilityMeasure InfiniteHermitian, UnitarilyInvariant (M : Measure InfiniteHermitian) →\n      ∃ (rN : ℕ → InfiniteHermitian → Omega) (m : ProbabilityMeasure Omega),\n        (∀ N, Measurable (rN N)) ∧\n        (∀ N A, (rN N A).val =\n          ((alphaPlusAt N A, alphaMinusAt N A), (traceAt N A, squareTraceAt N A))) ∧\n        IsSpectralMixing κ M m ∧ (∀ m', IsSpectralMixing κ M m' → m' = m) ∧\n        (∃ r : InfiniteHermitian → Omega, Measurable r ∧\n          (∀ᵐ A ∂(M : Measure InfiniteHermitian), Recovers A (r A)) ∧ M.map r = m) ∧\n        Tendsto (fun N => M.map (rN N)) atTop (𝓝 m)",
+      "signature_token_sha256": "60a7adfe83f6684718705c13d9874bd55b254ccff9d66820058f9502828d3523",
+      "proof_status": "proved in existing formalisation",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "suite": "matrix",
+      "declaration": "InverseWishartComparator.recoveredParameters",
+      "signature": "theorem recoveredParameters :\n  ∀ ν : ℝ, -1 < ν → ∀ M : ProbabilityMeasure InfiniteHermitian, IsInverseWishart ν M →\n    ∃ r : InfiniteHermitian → Omega, Measurable r ∧\n      ∀ᵐ A ∂(M : Measure InfiniteHermitian),\n        Recovers A (r A) ∧ (∀ i, alphaMinus (r A) i = 0) ∧\n        (∀ i, 0 < alphaPlus (r A) i) ∧ gamma2 (r A) = 0 ∧\n        Summable (alphaPlus (r A)) ∧ gamma1 (r A) = ∑' i, alphaPlus (r A) i",
+      "signature_token_sha256": "6d5d4d6b497f647398c5d4eba9460d4fb609bc816251495d95fe7eaef21f26ed",
+      "proof_status": "proved in existing formalisation",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "suite": "matrix",
+      "declaration": "InverseWishartComparator.eigenvalueConsistency",
+      "signature": "theorem eigenvalueConsistency :\n  ∀ ν : ℝ, -1 < ν → ∃ μ : (N : ℕ) → ProbabilityMeasure (OV.Tuple N),\n    (∀ N, (μ N : Measure (OV.Tuple N)).map OV.Tuple.x = inverseLaguerreEigenvalueLaw ν N) ∧\n      ∀ N, OV.Orbital.dixonAndersonKernel N (2 / 2) (by norm_num) ∘ₘ\n        (μ (N + 1) : Measure (OV.Tuple (N + 1))) = (μ N : Measure (OV.Tuple N))",
+      "signature_token_sha256": "ac00fb200c3bcaf3438bf6788f91c5aca2b4213b081a9f5ba7b8b0e95e8a39f7",
+      "proof_status": "proved in existing formalisation",
+      "external_mathematical_hypotheses": []
+    }
+  ],
+  "production_export": "InverseWishart.NativeReuseCheck.theorem1_6",
+  "production_type": "InverseWishart.Draft.Theorem1_6"
+}

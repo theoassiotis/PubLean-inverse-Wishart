@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "InverseWishartComparator.theorem1_6",
+    "InverseWishartComparator.classification",
+    "InverseWishartComparator.matrixCornerConsistency",
+    "InverseWishartComparator.inverseWishartExistence",
+    "InverseWishartComparator.finiteSpectrum",
+    "InverseWishartComparator.ergodicApproximation",
+    "InverseWishartComparator.recoveredParameters",
+    "InverseWishartComparator.eigenvalueConsistency"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
